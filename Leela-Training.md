@@ -1,6 +1,6 @@
 # Network Links 
 
-_[note - my networks at first used the T# system as on the main training runs, but that got confusing so now they are all renamed J# followed by an index that typically corresponds to thousands of training steps. e.g. J7-10 would indicate my 7th training run at its 10,000th training step]_
+_[my networks at first used the T# system as on the main training runs, but that got confusing so now they are all renamed J# and an index that typically corresponds to thousands of training steps. e.g. J7-10 would indicate my 7th training run at its 10,000th training step]_
 
 **192x16b:** 192 filters, 16 blocks, SE (ratio 6), WDL value head, conv policy head, trained on T40 games 
 * [J20-440](https://mega.nz/#!qddT2ATA!x35YNBm_4wUj7w9Cl5OidW4ZZuMO5-ibmVE17r4-Wj8) 
