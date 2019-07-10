@@ -10,6 +10,7 @@ _[my networks at first used the T# system as on the main training runs, but that
 
 **320x24b:** 320 filters, 24 blocks, SE (ratio 10), WDL head head, conv policy head, trained on T40 games 
 * [J13-370](https://mega.nz/#!6ANVUITD!KSQrs7yE9s3TuE55k6E3RInZ6rEXwBgn_U38NtIH-KE) nearing training completion
+* [J13-347](https://mega.nz/#!eMcliaIA!WKroTNZzHsx6VyR0tFlW4P7YjsMYrjggGluU8H3tn8E)
 
 **256x16b:** 256 filters, 16 blocks, SE (ratio 8), WDL value head, conv policy head, trained on T40 games
 * [J17-190](https://mega.nz/#!qMVRTA4J!oD0lvBojD02QtQRTSx_DvOus15r69BcZF9tfx4UfK0c) mid-training
