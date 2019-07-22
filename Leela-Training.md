@@ -3,7 +3,7 @@
 _[my networks at first used the T# system as on the main training runs, but that got confusing so now they are all renamed J# and an index that typically corresponds to thousands of training steps. e.g. J7-10 would indicate my 7th training run at its 10,000th training step]_
 
 **192x16b:** 192 filters, 16 blocks, SE (ratio 6), WDL value head, conv policy head, trained on T40 games
-* [J20-460](https://mega.nz/#!rY10lagZ!PvXMqcuH65XrJVrugLJpKLL-A6gunyc2x8pFd0ATOz4) training complete
+* [J20-460](https://mega.nz/#!rY10lagZ!PvXMqcuH65XrJVrugLJpKLL-A6gunyc2x8pFd0ATOz4)  - training complete
 * [J20-450](https://mega.nz/#!OQs2jQDZ!2ic2oKmWqIhZ8FSIp8W3fJNyODjC-HgcBKsCpOkvtag)
 * [J20-440](https://mega.nz/#!qddT2ATA!x35YNBm_4wUj7w9Cl5OidW4ZZuMO5-ibmVE17r4-Wj8)
 * [J20-400](https://mega.nz/#!XIdRmCqa!XPSlo5xfMvvw2tVsoIPUITXxMXk3Cvp46QG2-gtNWto)
@@ -11,7 +11,7 @@ _[my networks at first used the T# system as on the main training runs, but that
 * [J20-340](https://mega.nz/#!6dlmGaYT!I2rL14xiGrGIA1KQMFXorlHaH3Y8JPo7AB6_IO9cS_U)
 
 **320x24b:** 320 filters, 24 blocks, SE (ratio 10), WDL head head, conv policy head, trained on T40 games 
-* [J13-410](https://mega.nz/#!7R0EkYYA!vgvfuLVISACgMwdP3Kjdnn7XNo4Zva5ZJrqKh7gZUss) 7-20-2019 up to date with T40 games
+* [J13-410](https://mega.nz/#!7R0EkYYA!vgvfuLVISACgMwdP3Kjdnn7XNo4Zva5ZJrqKh7gZUss)  - on 7-20-2019 up to date with T40 games
 * [J13-400](https://mega.nz/#!LN0gTYKa!5QE34nFgjILP7ERV_-3JerCjRa-OxRuFnP1vcARPrHI)
 * [J13-390](https://mega.nz/#!CNNUxKSZ!LgGl9eGnQpZggmbELh4CvY_tOFEM-nkMSb9gqs5Y7a4)
 * [J13-380](https://mega.nz/#!WANXXS5Q!5frSjRz6tx-3eDmnKVVYVuf66j91IQ4JBC9HHnaoIOU)
