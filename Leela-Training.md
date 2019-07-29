@@ -2,6 +2,10 @@
 
 _[my networks at first used the T# system as on the main training runs, but that got confusing so now they are all renamed J# and an index that typically corresponds to thousands of training steps. e.g. J7-10 would indicate my 7th training run at its 10,000th training step]_
 
+**256x20b:** continuation of T40 training with experimental training conditions. Starting net 42770, all T40 games from the LR 0.0007 on, combined into one huge training window (about 12M games) and trained with LR 0.002 (up to step 2k), LR 0.001 (up to step 14k), LR 0.0006 (up to step 28k), then LR 0.0003. The hypothesis is that normal training on progressive windows learns later positions better than earlier ones, and that the megawindow approach will learn evenly. I also converted to a WDL head, so that is a possible confounder of interpretation.
+* nets will be posted soon, 800 node tests strongly suggest improvement
+
+
 **192x16b:** 192 filters, 16 blocks, SE (ratio 6), WDL value head, conv policy head, trained on T40 games
 * [J20-460](https://mega.nz/#!rY10lagZ!PvXMqcuH65XrJVrugLJpKLL-A6gunyc2x8pFd0ATOz4)  - training complete
 * [J20-450](https://mega.nz/#!OQs2jQDZ!2ic2oKmWqIhZ8FSIp8W3fJNyODjC-HgcBKsCpOkvtag)
