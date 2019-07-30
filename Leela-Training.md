@@ -21,7 +21,7 @@ New nets will be posted frequently from 2019-07-29 on. Training likely to go to 
 * [J20-380](https://mega.nz/#!iZtGGKQa!KJRCdiNHMsPGsN1tbW3xZx82y5inULUOntTewh5SBiI)
 * [J20-340](https://mega.nz/#!6dlmGaYT!I2rL14xiGrGIA1KQMFXorlHaH3Y8JPo7AB6_IO9cS_U)
 ***
-**320x24b:** 320 filters, 24 blocks, SE (ratio 10), WDL head head, conv policy head, trained on T40 games 
+**320x24b:** 320 filters, 24 blocks, SE (ratio 10), WDL head head, conv policy head, trained on T40 games. Also known as 'Terminator'. 
 * [J13-410](https://mega.nz/#!7R0EkYYA!vgvfuLVISACgMwdP3Kjdnn7XNo4Zva5ZJrqKh7gZUss)  - on 7-20-2019 up to date with T40 games
 * [J13-400](https://mega.nz/#!LN0gTYKa!5QE34nFgjILP7ERV_-3JerCjRa-OxRuFnP1vcARPrHI)
 * [J13-390](https://mega.nz/#!CNNUxKSZ!LgGl9eGnQpZggmbELh4CvY_tOFEM-nkMSb9gqs5Y7a4)
