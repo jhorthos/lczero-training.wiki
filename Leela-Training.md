@@ -10,6 +10,8 @@ New nets will be posted frequently from 2019-07-29 on. Training likely to go to 
 * [T40B.1-32](https://mega.nz/#!DBsDEKwA!O27hbH_SqIAsmzgsn4G8mbnwdhyvUhNHis524v2hxUM)
 
 
+***
+
 
 **192x16b:** 192 filters, 16 blocks, SE (ratio 6), WDL value head, conv policy head, trained on T40 games
 * [J20-460](https://mega.nz/#!rY10lagZ!PvXMqcuH65XrJVrugLJpKLL-A6gunyc2x8pFd0ATOz4)  - training complete
