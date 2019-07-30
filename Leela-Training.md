@@ -1,7 +1,7 @@
 # Network Links 
 
 _[my networks at first used the T# system as on the main training runs, but that got confusing so now they are all renamed J# and an index that typically corresponds to thousands of training steps. e.g. J7-10 would indicate my 7th training run at its 10,000th training step]_
-
+***
 **256x20b:** continuation of T40 training with experimental training conditions. Starting net is 42770. All T40 games from LR 0.0007 on were combined into one huge training window (about 12M games) and trained with LR 0.002 (up to step 2k), LR 0.001 (up to step 14k), LR 0.0006 (up to step 28k), then LR 0.0003. The hypothesis is that normal training on progressive windows learns later positions better than earlier ones, and that the megawindow approach will learn evenly. I also converted to a WDL head, so this is a possible confounder of interpretation. Nets labeled T40B.1 to indicate branch of T40 training. Pure zero (all training on T40 games). Other experiments likely coming soon, labeled T40B.2 etc.
 
 New nets will be posted frequently from 2019-07-29 on. Training likely to go to 100k (T40B.1-100) or more, newest nets listed first.
@@ -20,7 +20,7 @@ New nets will be posted frequently from 2019-07-29 on. Training likely to go to 
 * [J20-400](https://mega.nz/#!XIdRmCqa!XPSlo5xfMvvw2tVsoIPUITXxMXk3Cvp46QG2-gtNWto)
 * [J20-380](https://mega.nz/#!iZtGGKQa!KJRCdiNHMsPGsN1tbW3xZx82y5inULUOntTewh5SBiI)
 * [J20-340](https://mega.nz/#!6dlmGaYT!I2rL14xiGrGIA1KQMFXorlHaH3Y8JPo7AB6_IO9cS_U)
-
+***
 **320x24b:** 320 filters, 24 blocks, SE (ratio 10), WDL head head, conv policy head, trained on T40 games 
 * [J13-410](https://mega.nz/#!7R0EkYYA!vgvfuLVISACgMwdP3Kjdnn7XNo4Zva5ZJrqKh7gZUss)  - on 7-20-2019 up to date with T40 games
 * [J13-400](https://mega.nz/#!LN0gTYKa!5QE34nFgjILP7ERV_-3JerCjRa-OxRuFnP1vcARPrHI)
@@ -29,7 +29,7 @@ New nets will be posted frequently from 2019-07-29 on. Training likely to go to 
 * [J13-370](https://mega.nz/#!6ANVUITD!KSQrs7yE9s3TuE55k6E3RInZ6rEXwBgn_U38NtIH-KE)
 * [J13-360](https://mega.nz/#!nYtygAgL!1k6WQcxRI_9H7kTVoE5Xx-_wkEjITSr7BWqWsuFpSPM)
 * [J13-347](https://mega.nz/#!eMcliaIA!WKroTNZzHsx6VyR0tFlW4P7YjsMYrjggGluU8H3tn8E)
-
+***
 **256x16b:** 256 filters, 16 blocks, SE (ratio 8), WDL value head, conv policy head, trained on T40 games
 (training on hold to favor other experiments)
 * [J17-190](https://mega.nz/#!qMVRTA4J!oD0lvBojD02QtQRTSx_DvOus15r69BcZF9tfx4UfK0c) mid-training
