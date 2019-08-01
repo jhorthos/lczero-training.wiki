@@ -7,6 +7,7 @@ _[my networks at first used the T# system as on the main training runs, but that
 New nets will be posted frequently from 2019-07-29 on. Training likely to go to 100k (T40B.1-100), newest nets listed first.
 * [106](https://mega.nz/#!yd0hVIya!GA-pgV4aHxLhehJDPtmt16_jZy7NiNn7_a61T9kvJ5M)
 * [102](https://mega.nz/#!fd9FWSCS!ifjsWCHJBM2QVT5J8W3eNhoc2miyuihjXQ_di_1xdVE)
+* [98](https://mega.nz/#!rNkl3Cpb!XreoKrOBR1CLdx5c5jJB-w3II1mudr0fRHxDbjmxZEo)
 * [T40B.1-94](https://mega.nz/#!2A83EYCA!oTlkHOyqKfyhr4s-mxf0RUywAIMJhTLG5l5NEm1pWmg)
 * [T40B.1-86](https://mega.nz/#!qQ1hDYBL!Mf2yiKsYXnCXkth_j36ptjsK-gGg5xpqt9d5nr1Ie4A)
 * [T40B.1-80](https://mega.nz/#!SQ8VlCpb!x_PeKjqbD_R9Tlm49GhjzszA0on-KlcPEHgaXh3g1oE)
