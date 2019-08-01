@@ -5,6 +5,7 @@ _[my networks at first used the T# system as on the main training runs, but that
 **256x20b:** continuation of T40 training with experimental training conditions. Starting net is 42770. All T40 games from LR 0.0007 on were combined into one huge training window (about 12M games) and trained with starting LR 0.002 gradually decreasing to 0.00005. The hypothesis is that normal training on progressive windows learns later positions better than earlier ones, and that the megawindow approach will learn evenly. I also converted to a WDL head, so this is a possible confounder of interpretation. Nets labeled T40B.1 to indicate branch of T40 training. Pure zero (all training on T40 games). Other experiments likely coming soon, labeled T40B.2 etc.
 
 New nets will be posted frequently from 2019-07-29 on. Training likely to go to 100k (T40B.1-100), newest nets listed first.
+* [102](https://mega.nz/#!fd9FWSCS!ifjsWCHJBM2QVT5J8W3eNhoc2miyuihjXQ_di_1xdVE)
 * [T40B.1-94](https://mega.nz/#!2A83EYCA!oTlkHOyqKfyhr4s-mxf0RUywAIMJhTLG5l5NEm1pWmg)
 * [T40B.1-86](https://mega.nz/#!qQ1hDYBL!Mf2yiKsYXnCXkth_j36ptjsK-gGg5xpqt9d5nr1Ie4A)
 * [T40B.1-80](https://mega.nz/#!SQ8VlCpb!x_PeKjqbD_R9Tlm49GhjzszA0on-KlcPEHgaXh3g1oE)
