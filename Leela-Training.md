@@ -18,7 +18,8 @@ T40B.1 TRAINING FINISHED net 106 is the last net
 * [T40B.1-36](https://mega.nz/#!LIsDTI5J!qODKDFkyriCzD-8Uq7GgKcLjxW2bAbdVrayG3MOy8e8)
 
 800 fixed node matches for T40B.1 nets:
-```   # PLAYER              :  RATING  ERROR   POINTS  PLAYED   (%)     W      L      D
+```
+   # PLAYER              :  RATING  ERROR   POINTS  PLAYED   (%)     W      L      D
    1 lc0.net.T40B-86     :    15.3    8.0   1564.5    3000    52   638    509   1853
    2 lc0.net.T40B-94     :    14.7    8.0   1562.0    3000    52   662    538   1800
    3 lc0.net.T40B-82     :    14.6    7.9   1561.5    3000    52   652    529   1819
