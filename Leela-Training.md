@@ -2,7 +2,7 @@
 
 _[my networks at first used the T# system as on the main training runs, but that got confusing so now they are all renamed J# and an index that typically corresponds to thousands of training steps. e.g. J7-10 would indicate my 7th training run at its 10,000th training step]_
 ***
-**256x20b:** T40B.1 is a continuation of T40 training with experimental training conditions. Starting net is 42770. All T40 training games from LR 0.0007 on were combined into one huge training window (about 12M games) and trained with starting LR 0.002 gradually decreasing to 0.00005. The hypothesis is that normal training on progressive windows learns positions from later games better than earlier ones, and that the megawindow approach will learn evenly. This training discards the benefit of reinforcement enjoyed in the parent T40 run. I also converted to a WDL head and did my usual partial 7-man table base rescoring, so these are possible confounders for interpretation. Nets labeled T40B.1 to indicate branch 1 of T40 training. Pure zero (all training on T40 games).
+**256x20b:** T40B.1 is a continuation of T40 training with experimental training conditions. Starting net is 42770. All T40 training games from LR 0.0007 on were combined into one huge training window (about 12M games) and trained with starting LR 0.002 gradually decreasing to 0.00005. The hypothesis is that normal training on progressive windows learns positions from later games better than earlier ones, and that the megawindow approach will learn evenly. This training discards the benefit of reinforcement enjoyed in the parent T40 run. I also converted to a WDL head and did my usual partial 7-man table base rescoring, so these are possible confounders for interpretation. Nets labeled T40B.1 to indicate branch 1 of T40 training. Pure zero (all training on T40 games). Low node Elo estimates are below net links.
 
 T40B.1 TRAINING FINISHED net 106 is the last net
 * [T40B.1-106](https://mega.nz/#!yd0hVIya!GA-pgV4aHxLhehJDPtmt16_jZy7NiNn7_a61T9kvJ5M)
@@ -17,7 +17,7 @@ T40B.1 TRAINING FINISHED net 106 is the last net
 * [T40B.1-40](https://mega.nz/#!bR1RFQSb!XsL1Y6Sr4TU4-Df9XR8Vr0zANqHhri3FMBzPwY-zOZ4)
 * [T40B.1-36](https://mega.nz/#!LIsDTI5J!qODKDFkyriCzD-8Uq7GgKcLjxW2bAbdVrayG3MOy8e8)
 
-800 fixed node matches for T40B.1 nets:
+800 fixed node matches for T40B.1 nets played against parent net 42770 (~best T40):
 ```
    # PLAYER              :  RATING  ERROR   POINTS  PLAYED   (%)     W      L      D
    1 lc0.net.T40B-86     :    15.3    8.0   1564.5    3000    52   638    509   1853
