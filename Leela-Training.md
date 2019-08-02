@@ -17,7 +17,7 @@ T40B.1 TRAINING FINISHED net 106 is the last net
 * [T40B.1-40](https://mega.nz/#!bR1RFQSb!XsL1Y6Sr4TU4-Df9XR8Vr0zANqHhri3FMBzPwY-zOZ4)
 * [T40B.1-36](https://mega.nz/#!LIsDTI5J!qODKDFkyriCzD-8Uq7GgKcLjxW2bAbdVrayG3MOy8e8)
 
-T40B.2 will also use the megawindow approach of T40B.1 but will use a cosine annealing cyclical LR. Started training 2019-08-01. Nets from each low point in the cyclical LR will be posted, plus a final net weight-averaged over all of those nets (true SWA). The approach is close to that described in <https://towardsdatascience.com/https-medium-com-reina-wang-tw-stochastic-gradient-descent-with-restarts-5f511975163>, except that the peak LR at each cycle is gradually decreased.
+T40B.2 will also use the megawindow approach of T40B.1 but will use a cosine annealing cyclical LR. Started training 2019-08-01. Nets from each low point in the cyclical LR will be posted, plus a final net weight-averaged over all of those nets (true SWA). The method and logic is close to that described in <https://towardsdatascience.com/https-medium-com-reina-wang-tw-stochastic-gradient-descent-with-restarts-5f511975163>, except that the peak LR at each cycle is gradually decreased.
 ***
 
 **192x16b:** 192 filters, 16 blocks, SE (ratio 6), WDL value head, conv policy head, trained on T40 games
