@@ -17,6 +17,28 @@ T40B.1 TRAINING FINISHED net 106 is the last net
 * [T40B.1-40](https://mega.nz/#!bR1RFQSb!XsL1Y6Sr4TU4-Df9XR8Vr0zANqHhri3FMBzPwY-zOZ4)
 * [T40B.1-36](https://mega.nz/#!LIsDTI5J!qODKDFkyriCzD-8Uq7GgKcLjxW2bAbdVrayG3MOy8e8)
 
+800 fixed node matches for T40B.1 nets:
+```   # PLAYER              :  RATING  ERROR   POINTS  PLAYED   (%)     W      L      D
+   1 lc0.net.T40B-86     :    15.3    8.0   1564.5    3000    52   638    509   1853
+   2 lc0.net.T40B-94     :    14.7    8.0   1562.0    3000    52   662    538   1800
+   3 lc0.net.T40B-82     :    14.6    7.9   1561.5    3000    52   652    529   1819
+   4 lc0.net.T40B-106    :    14.1    7.7   1559.5    3000    52   661    542   1797
+   5 lc0.net.T40B-40     :    11.4    7.8   1548.0    3000    52   636    540   1824
+   6 lc0.net.T40B-78     :    10.9    7.9   1546.0    3000    52   651    559   1790
+   7 lc0.net.T40B-98     :     9.7    8.1   1541.0    3000    51   644    562   1794
+   8 lc0.net.T40B-102    :     7.5    7.8   1531.5    3000    51   651    588   1761
+   9 lc0.net.T40B-90     :     7.1    7.7   1530.0    3000    51   621    561   1818
+  10 lc0.net.T40B-32     :     6.4    7.9   1527.0    3000    51   628    574   1798
+  11 lc0.net.T40B-44     :     6.3    7.8   1526.5    3000    51   617    564   1819
+  12 lc0.net.T40B-60     :     5.9    7.8   1525.0    3000    51   600    550   1850
+  13 lc0.net.T40B-64     :     5.7    8.0   1524.0    3000    51   624    576   1800
+  14 lc0.net.T40B-36     :     4.7    8.0   1520.0    3000    51   612    572   1816
+  15 lc0.net.T40B-14     :     4.7   12.3    608.0    1200    51   257    241    702
+  16 lc0.net.T40B-56     :     2.8    7.6   1512.0    3000    50   585    561   1854
+  17 lc0.net.42770       :     0.0   ----  24824.0   50800    49  9473  10625  30702
+  18 lc0.net.T40B-22     :    -0.2   10.8    799.5    1600    50   313    314    973
+  19 lc0.net.T40B-48     :    -2.4    7.9   1490.0    3000    50   573    593   1834```
+
 T40B.2 will also use the megawindow approach of T40B.1 but will use a cosine annealing cyclical LR. Started training 2019-08-01. Nets from each low point in the cyclical LR will be posted, plus a final net weight-averaged over all of those nets (true SWA). The method and logic is close to that described in <https://towardsdatascience.com/https-medium-com-reina-wang-tw-stochastic-gradient-descent-with-restarts-5f511975163>, except that the peak LR at each cycle is gradually decreased.
 ***
 
