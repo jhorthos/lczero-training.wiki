@@ -11,11 +11,6 @@ T40B.1 TRAINING FINISHED net 106 is the last net
 * [T40B.1-94](https://mega.nz/#!2A83EYCA!oTlkHOyqKfyhr4s-mxf0RUywAIMJhTLG5l5NEm1pWmg)
 * [T40B.1-86](https://mega.nz/#!qQ1hDYBL!Mf2yiKsYXnCXkth_j36ptjsK-gGg5xpqt9d5nr1Ie4A)
 * [T40B.1-80](https://mega.nz/#!SQ8VlCpb!x_PeKjqbD_R9Tlm49GhjzszA0on-KlcPEHgaXh3g1oE)
-* [T40B.1-60](https://mega.nz/#!3V9zgIhR!cOz2g7ykVk1BCDDI1r4hMeRj7dvrHqhgKD_nRVZE6L0)
-* [T40B.1-56](https://mega.nz/#!TUsxUIpD!LwnQspHvtnKst24mnNRjD8mrvIjq4s5i7fpKu7Ao1Dk)
-* [T40B.1-44](https://mega.nz/#!6c1H3KjB!GPt37FiHdTYhyKbYT1rsubo_BSrBc22HxUhyEZF_TLg)
-* [T40B.1-40](https://mega.nz/#!bR1RFQSb!XsL1Y6Sr4TU4-Df9XR8Vr0zANqHhri3FMBzPwY-zOZ4)
-* [T40B.1-36](https://mega.nz/#!LIsDTI5J!qODKDFkyriCzD-8Uq7GgKcLjxW2bAbdVrayG3MOy8e8)
 
 800 fixed node matches for T40B.1 nets played against parent net 42770 (~best T40):
 ```
