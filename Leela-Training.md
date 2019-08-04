@@ -37,7 +37,9 @@ T40B.1 TRAINING FINISHED net 106 is the last net
 
 ***
 
-T40B.2 will also use the megawindow approach of T40B.1 but will use a cosine annealing cyclical LR. Started training 2019-08-01. Nets from each low point in the cyclical LR will be posted, plus a final net weight-averaged over all of those nets (true SWA). The method and logic is close to that described in <https://towardsdatascience.com/https-medium-com-reina-wang-tw-stochastic-gradient-descent-with-restarts-5f511975163>, except that the peak LR at each cycle is gradually decreased. The cycle is 12k steps in length - I am posting them starting at the 4th cycle (early cycles are weaker, as expected):
+T40B.2 will also use the megawindow approach of T40B.1 but will use a cosine annealing cyclical LR. Started training 2019-08-01. Nets from each low point in the cyclical LR will be posted, plus a final net weight-averaged over all of those nets (true SWA). The method and logic is close to that described in <https://towardsdatascience.com/https-medium-com-reina-wang-tw-stochastic-gradient-descent-with-restarts-5f511975163>, except that the peak LR at each cycle is gradually decreased. The cycle is 12k steps in length - I am posting them starting at the 4th cycle (early cycles are weaker, as expected). Run will continue to 96k or 108k steps.
+
+* [T40B.2-60](http://data.lczero.org/files/networks-contrib/T40B.2-60)
 * [T40B.2-48](http://data.lczero.org/files/networks-contrib/T40B.2-48)
 
 ***
