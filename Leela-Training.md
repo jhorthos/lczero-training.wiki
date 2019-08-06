@@ -46,6 +46,8 @@ T40B.2 will also use the megawindow approach of T40B.1 but will use a cosine ann
 
 ***
 
+T40B.3 has started and will be similar to B.1 except a bigger training batch size.
+
 ***
 
 **192x16b:** 192 filters, 16 blocks, SE (ratio 6), WDL value head, conv policy head, trained on T40 games
