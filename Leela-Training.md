@@ -44,9 +44,9 @@ T40B.2 will also use the megawindow approach of T40B.1 but will use a cosine ann
 
 800 fixed node matches for best T40B.2 net against parent net 42770 (~best T40):
 ```
-   # PLAYER               :  RATING  ERROR  POINTS  PLAYED   (%)    W    L     D  CFS(%)
-   1 lc0.net.T40B.2-60    :    15.5    7.5  1565.0    3000    52  635  505  1860     100
-   2 lc0.net.42770        :     0.0   ----  1435.0    3000    48  505  635  1860     ---
+   # PLAYER                :  RATING  ERROR  POINTS  PLAYED   (%)    W    L     D  CFS(%)
+   1 lc0.net.T40B.2-106    :    15.2    7.6  1564.0    3000    52  642  514  1844     100
+   2 lc0.net.42770         :     0.0   ----  1436.0    3000    48  514  642  1844     ---
 ```
 ***
 
