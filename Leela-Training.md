@@ -12,6 +12,7 @@ T40B.1 TRAINING FINISHED net 106 is the last net
 * [T40B.1-98](http://data.lczero.org/files/networks-contrib/T40B.1-98)
 * [T40B.1-94](http://data.lczero.org/files/networks-contrib/T40B.1-94)
 * [T40B.1-86](http://data.lczero.org/files/networks-contrib/T40B.1-86)
+
 800 fixed node matches for T40B.1 nets played against parent net 42770 (~best T40):
 ```
    # PLAYER              :  RATING  ERROR   POINTS  PLAYED   (%)     W      L      D
@@ -40,6 +41,7 @@ T40B.1 TRAINING FINISHED net 106 is the last net
 
 T40B.2 will also use the megawindow approach of T40B.1 but will use a cosine annealing cyclical LR. The method and logic is close to that described in <https://towardsdatascience.com/https-medium-com-reina-wang-tw-stochastic-gradient-descent-with-restarts-5f511975163>, except that the peak LR at each cycle is gradually decreased. The cycle is 12k steps in length for 8 cycles followed by 10k steps at the lowest LR. Only the final net is posted as it appears to be the best based on 800 node tests.
 * [T40B.2-106](http://data.lczero.org/files/networks-contrib/T40B.2-106)
+
 800 fixed node matches for best T40B.2 net against parent net 42770 (~best T40):
 ```
    # PLAYER               :  RATING  ERROR  POINTS  PLAYED   (%)    W    L     D  CFS(%)
