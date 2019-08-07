@@ -58,7 +58,7 @@ T40B.3 has started and will be similar to B.1 except a bigger training batch siz
 * [J20-460](https://mega.nz/#!rY10lagZ!PvXMqcuH65XrJVrugLJpKLL-A6gunyc2x8pFd0ATOz4)  - training complete
 * [J20-450](https://mega.nz/#!OQs2jQDZ!2ic2oKmWqIhZ8FSIp8W3fJNyODjC-HgcBKsCpOkvtag)
 * [J20-440](https://mega.nz/#!qddT2ATA!x35YNBm_4wUj7w9Cl5OidW4ZZuMO5-ibmVE17r4-Wj8)
-* [J20-400](https://mega.nz/#!XIdRmCqa!XPSlo5xfMvvw2tVsoIPUITXxMXk3Cvp46QG2-gtNWto)
+* [J20-400](https://mega.nz/#!zAVElQgQ!ELw33bacUmF3ZCCmznRHUNxFk7n2YgoMDE-q-glXKH4)
 * [J20-380](https://mega.nz/#!iZtGGKQa!KJRCdiNHMsPGsN1tbW3xZx82y5inULUOntTewh5SBiI)
 * [J20-340](https://mega.nz/#!6dlmGaYT!I2rL14xiGrGIA1KQMFXorlHaH3Y8JPo7AB6_IO9cS_U)
 ***
