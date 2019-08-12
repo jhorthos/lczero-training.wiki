@@ -13,7 +13,7 @@ T40B.1 TRAINING FINISHED net 106 is the last net
 * [T40B.1-94](http://data.lczero.org/files/networks-contrib/T40B.1-94)
 * [T40B.1-86](http://data.lczero.org/files/networks-contrib/T40B.1-86)
 
-800 fixed node matches (trimmed) for T40B.1 nets played against parent net 42770 (~best T40):
+800 fixed node matches for T40B.1 nets played against parent net 42770 (~best T40):
 ```
    # PLAYER              :  RATING  ERROR   POINTS  PLAYED   (%)     W      L      D
    1 lc0.net.T40B-86     :    15.3    8.0   1564.5    3000    52   638    509   1853
@@ -25,7 +25,7 @@ T40B.1 TRAINING FINISHED net 106 is the last net
    7 lc0.net.T40B-98     :     9.7    8.1   1541.0    3000    51   644    562   1794
    8 lc0.net.T40B-102    :     7.5    7.8   1531.5    3000    51   651    588   1761
    9 lc0.net.T40B-90     :     7.1    7.7   1530.0    3000    51   621    561   1818
-  ....
+  .... (trimmed)
   17 lc0.net.42770       :     0.0   ----  24824.0   50800    49  9473  10625  30702
 
 ```
