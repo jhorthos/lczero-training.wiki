@@ -50,7 +50,11 @@ T40B.2 will also use the megawindow approach of T40B.1 but will use a cosine ann
 ```
 ***
 
-T40B.3 has started and will be similar to B.1 except a bigger training batch size.
+T40B.3 was similar to B.1 except a bigger training batch size. This did not appear to improve on B.1 and no nets are posted.
+
+***
+
+T40B.4 has started and is similar to B.1 except a smaller training batch size.
 
 ***
 
