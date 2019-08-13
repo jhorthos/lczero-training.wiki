@@ -68,6 +68,8 @@ T40B.4 has started and is similar to B.1 except a smaller training batch size.
 * [J13-360](https://mega.nz/#!nYtygAgL!1k6WQcxRI_9H7kTVoE5Xx-_wkEjITSr7BWqWsuFpSPM)
 * [J13-347](https://mega.nz/#!eMcliaIA!WKroTNZzHsx6VyR0tFlW4P7YjsMYrjggGluU8H3tn8E)
 ***
+J13 last net at LR 0.2: [J13-50](https://mega.nz/#!rAlwxIDJ!jJ3MgmcmWp1o8Ks9A2FpYJZ-tPwmeZX-k81Xn-aG69Q)
+***
 **256x16b:** 256 filters, 16 blocks, SE (ratio 8), WDL value head, conv policy head, trained on T40 games
 (training on hold to favor other experiments)
 * [J17-190](https://mega.nz/#!qMVRTA4J!oD0lvBojD02QtQRTSx_DvOus15r69BcZF9tfx4UfK0c) mid-training
