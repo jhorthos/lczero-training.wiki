@@ -48,6 +48,8 @@ T40B.3 was similar to B.1 except a bigger training batch size. This did not appe
 ***
 
 T40B.4 has started and is similar to B.1 except a smaller training batch size.
+Best net so far according to 800 node quick tests:
+* [T40B.4-160](/home/lc0/www/files/networks-contrib/T40B.4-160)
 
 ***
 
