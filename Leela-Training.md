@@ -50,7 +50,8 @@ T40B.3 was similar to B.1 except a bigger training batch size. This did not appe
 T40B.4 has started and is similar to B.1 except a smaller training batch size. Will run to 240k or 250k steps.
 Best net so far according to 800 node quick tests:
 * [T40B.4-160](http://data.lczero.org/files/networks-contrib/T40B.4-160)  :  +21 (+/-8) Elo to 42770 by 800 node test
-
+* [T40B.4-180](http://data.lczero.org/files/networks-contrib/T40B.4-180)  :  no low node data yet
+* [T40B.4-200](http://data.lczero.org/files/networks-contrib/T40B.4-200)  :  no low node data yet
 ***
 
 **192x16b:** 192 filters, 16 blocks, SE (ratio 6), WDL value head, conv policy head, trained on T40 games
