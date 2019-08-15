@@ -49,8 +49,8 @@ T40B.3 was similar to B.1 except a bigger training batch size. This did not appe
 
 T40B.4 is running and is similar to B.1 except for a smaller training batch size. Will run to 260k steps. Nearly complete. [nota bene there was a clerical error in Elo assignments, now fixed]
 
-* [T40B.4-240](http://data.lczero.org/files/networks-contrib/T40B.4-240)  :  no Elo test yet
-* [T40B.4-220](http://data.lczero.org/files/networks-contrib/T40B.4-220)  :  +11 (+/-8) Elo to 42770 in 800 node test
+* [T40B.4-240](http://data.lczero.org/files/networks-contrib/T40B.4-240)  :  +13 (+/-8) Elo to 42770 in 800 node test
+* [T40B.4-220](http://data.lczero.org/files/networks-contrib/T40B.4-220)  :  +11 (+/-8) Elo ditto
 * [T40B.4-200](http://data.lczero.org/files/networks-contrib/T40B.4-200)  :  +19 (+/-8) Elo ditto
 * [T40B.4-180](http://data.lczero.org/files/networks-contrib/T40B.4-180)  :  +11 (+/-8) Elo ditto
 * [T40B.4-160](http://data.lczero.org/files/networks-contrib/T40B.4-160)  :  +21 (+/-8) Elo ditto
