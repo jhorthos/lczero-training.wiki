@@ -72,7 +72,6 @@ T40B.4 is is similar to B.1 except for a smaller training batch size. Now comple
 **320x24b:** 320 filters, 24 blocks, SE (ratio 10), WDL head head, conv policy head, trained on T40 games, complete. Also known as the 'Terminator' series. Removed rarely used nets - available by request. 410 is likely the best. 
 * [J13-410](http://data.lczero.org/files/networks-contrib/J13-410)  - on 7-20-2019 up to date with T40 games
 * [J13-370](https://mega.nz/#!6ANVUITD!KSQrs7yE9s3TuE55k6E3RInZ6rEXwBgn_U38NtIH-KE)
-***
 J13 last net at LR 0.2: [J13-50](https://mega.nz/#!rAlwxIDJ!jJ3MgmcmWp1o8Ks9A2FpYJZ-tPwmeZX-k81Xn-aG69Q)
 ***
 J13B.2 attempt to improve on J13 using the same method as for T40B.4 (there was a J13B.1 but it wasn't very successful, no nets posted). Still running, probable best so far:
