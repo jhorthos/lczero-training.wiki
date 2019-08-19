@@ -1,6 +1,7 @@
 # Network Links 
 
 _[my networks at first used the T# system as on the main training runs, but that got confusing so now they are all renamed J# and an index that typically corresponds to thousands of training steps. e.g. J7-10 would indicate my 7th training run at its 10,000th training step]_
+_[the "B" designation indicates a branch from an original reinforcement learning run, really usually more like a polish than a branch]_
 ***
 Now running a megawindow try at improving J13 (Terminator) and looks hopeful - posting below. 
 T40B nets now complete through B.4 and I think I have squeezed as much possible.
