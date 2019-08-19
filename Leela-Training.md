@@ -2,7 +2,8 @@
 
 _[my networks at first used the T# system as on the main training runs, but that got confusing so now they are all renamed J# and an index that typically corresponds to thousands of training steps. e.g. J7-10 would indicate my 7th training run at its 10,000th training step]_
 ***
-Scroll down to find the newest T40B nets - now posting (T40B.2) and B.3 coming soon.
+Now running a megawindow try at improving J13 (Terminator) and looks hopeful - posting below. 
+T40B nets now complete through B.4 and I think I have squeezed as much possible.
 ***
 **256x20b:** T40B.1 is a continuation of T40 training with experimental training conditions. Starting net is 42770. All T40 training games from LR 0.0007 on were combined into one huge training window (about 12M games) and trained with starting LR 0.002 gradually decreasing to 0.00005. The hypothesis is that normal training on progressive windows learns positions from later games better than earlier ones, and that the megawindow approach will learn evenly (though it discards the benefit of reinforcement enjoyed in the parent T40 run). I also converted to a WDL head and did my usual partial 7-man table base rescoring, so these are possible confounders for interpretation. Nets labeled T40B.1 to indicate branch 1 of T40 training. Pure zero (all training on T40 games). Low node Elo estimates now complete, shown below net links. I removed the older nets - ping me on Discord if you want them (you don't, they aren't as good).
 
@@ -66,17 +67,14 @@ T40B.4 is is similar to B.1 except for a smaller training batch size. Now comple
 * [J20-380](https://mega.nz/#!iZtGGKQa!KJRCdiNHMsPGsN1tbW3xZx82y5inULUOntTewh5SBiI)
 * [J20-340](https://mega.nz/#!6dlmGaYT!I2rL14xiGrGIA1KQMFXorlHaH3Y8JPo7AB6_IO9cS_U)
 ***
-**320x24b:** 320 filters, 24 blocks, SE (ratio 10), WDL head head, conv policy head, trained on T40 games. Also known as the 'Terminator' series. 
-* [J13-410](https://mega.nz/#!7R0EkYYA!vgvfuLVISACgMwdP3Kjdnn7XNo4Zva5ZJrqKh7gZUss)  - on 7-20-2019 up to date with T40 games
-* [J13-400](https://mega.nz/#!LN0gTYKa!5QE34nFgjILP7ERV_-3JerCjRa-OxRuFnP1vcARPrHI)
-* [J13-390](https://mega.nz/#!CNNUxKSZ!LgGl9eGnQpZggmbELh4CvY_tOFEM-nkMSb9gqs5Y7a4)
-* [J13-380](https://mega.nz/#!WANXXS5Q!5frSjRz6tx-3eDmnKVVYVuf66j91IQ4JBC9HHnaoIOU)
+**320x24b:** 320 filters, 24 blocks, SE (ratio 10), WDL head head, conv policy head, trained on T40 games, complete. Also known as the 'Terminator' series. Removed rarely used nets - available by request. 410 is like to be the best. 
+* [J13-410](http://data.lczero.org/files/networks-contrib/J13-410)  - on 7-20-2019 up to date with T40 games
 * [J13-370](https://mega.nz/#!6ANVUITD!KSQrs7yE9s3TuE55k6E3RInZ6rEXwBgn_U38NtIH-KE)
-* [J13-360](https://mega.nz/#!nYtygAgL!1k6WQcxRI_9H7kTVoE5Xx-_wkEjITSr7BWqWsuFpSPM)
-* [J13-347](https://mega.nz/#!eMcliaIA!WKroTNZzHsx6VyR0tFlW4P7YjsMYrjggGluU8H3tn8E)
 ***
 J13 last net at LR 0.2: [J13-50](https://mega.nz/#!rAlwxIDJ!jJ3MgmcmWp1o8Ks9A2FpYJZ-tPwmeZX-k81Xn-aG69Q)
 ***
+J13B.2 attempt to improve on J13 using the same method as for T40B.4:
+
 **256x16b:** 256 filters, 16 blocks, SE (ratio 8), WDL value head, conv policy head, trained on T40 games
 (training on hold to favor other experiments)
 * [J17-190](https://mega.nz/#!qMVRTA4J!oD0lvBojD02QtQRTSx_DvOus15r69BcZF9tfx4UfK0c) mid-training
