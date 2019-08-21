@@ -76,7 +76,7 @@ T40B.4 is is similar to B.1 except for a smaller training batch size. Now comple
 last J13 net at LR 0.2: [J13-50](https://mega.nz/#!rAlwxIDJ!jJ3MgmcmWp1o8Ks9A2FpYJZ-tPwmeZX-k81Xn-aG69Q)
 ***
 J13B.2 attempt to improve on J13 using the same method as for T40B.4 (there is a J13B.1 but it wasn't very successful, no nets posted). Still running, probable best so far:
-* [J13B.2-158](http://data.lczero.org/files/networks-contrib/J13B.2-158)  :  +14 +/- 9 Elo to J13-410 (200 fixed node test)
+* [J13B.2-158](http://data.lczero.org/files/networks-contrib/J13B.2-158)  :  +14 +/- 9 Elo to J13-410 (200 fixed node test) - note preliminary result - this net might be worse than 136 at higher nodes
 * [J13B.2-136](http://data.lczero.org/files/networks-contrib/J13B.2-136)  :  +16 +/- 9 Elo to J13-410 (200 fixed node test)
 
 ***
