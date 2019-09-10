@@ -81,6 +81,7 @@ J13B.2 attempt to improve on J13 using the same method as for T40B.4 (there is a
 * [J13B.2-158](http://data.lczero.org/files/networks-contrib/J13B.2-158)  :  +14 +/- 9 Elo to J13-410 (200 fixed node test) - note preliminary result - this net might be worse than 136 at higher nodes
 * [J13B.2-148](http://data.lczero.org/files/networks-contrib/J13B.2-148)  : untested
 * [J13B.2-136](http://data.lczero.org/files/networks-contrib/J13B.2-136)  :  +16 +/- 9 Elo to J13-410 (200 fixed node test)
+
 3000 fixed node tests against parent net:
 ```
    # PLAYER                :  RATING  ERROR  POINTS  PLAYED   (%)    W    L     D
