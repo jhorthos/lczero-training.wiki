@@ -75,12 +75,19 @@ T40B.4 is is similar to B.1 except for a smaller training batch size. Now comple
 
 last J13 net at LR 0.2: [J13-50](https://mega.nz/#!rAlwxIDJ!jJ3MgmcmWp1o8Ks9A2FpYJZ-tPwmeZX-k81Xn-aG69Q)
 ***
-J13B.2 attempt to improve on J13 using the same method as for T40B.4 (there is a J13B.1 but it wasn't very successful, no nets posted). Probable best nets (VERY low node tests only):
+J13B.2 attempt to improve on J13 using the same method as for T40B.4 (there is a J13B.1 but it wasn't very successful, no nets posted). I am currently running 3k fixed node tests for listed nets, all played against the parent net J13-410, results listed after the nets. The very low node tests will be removed as these results complete.
 
 * [J13B.2-168](http://data.lczero.org/files/networks-contrib/J13B.2-168)  : untested
 * [J13B.2-158](http://data.lczero.org/files/networks-contrib/J13B.2-158)  :  +14 +/- 9 Elo to J13-410 (200 fixed node test) - note preliminary result - this net might be worse than 136 at higher nodes
 * [J13B.2-148](http://data.lczero.org/files/networks-contrib/J13B.2-148)  : untested
 * [J13B.2-136](http://data.lczero.org/files/networks-contrib/J13B.2-136)  :  +16 +/- 9 Elo to J13-410 (200 fixed node test)
+```
+   # PLAYER                :  RATING  ERROR  POINTS  PLAYED   (%)    W    L     D
+   1 lc0.net.J13B.2-168    :    17.5   20.1   149.0     284    52   40   26   218
+   2 lc0.net.J13B.2-136    :    11.1    6.0  1547.0    3000    52  405  311  2284
+   3 lc0.net.J13B.2-158    :     3.6    6.3  1515.0    3000    51  390  360  2250
+   4 lc0.net.J13-410       :     0.0   ----  3073.0    6284    49  697  835  4752
+```
 
 ***
 **256x16b:** 256 filters, 16 blocks, SE (ratio 8), WDL value head, conv policy head, trained on T40 games
