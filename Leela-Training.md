@@ -77,10 +77,11 @@ last J13 net at LR 0.2: [J13-50](https://mega.nz/#!rAlwxIDJ!jJ3MgmcmWp1o8Ks9A2Fp
 ***
 J13B.2 attempt to improve on J13 using the same method as for T40B.4 (there is a J13B.1 but it wasn't very successful, no nets posted). Test results listed after the nets.
 
-* [J13B.2-178] soon
-* [J13B.2-168](http://data.lczero.org/files/networks-contrib/J13B.2-168)  : testing
+* [J13B.2-188] soon
+* [J13B.2-178](http://data.lczero.org/files/networks-contrib/J13B.2-178) : not yet tested
+* [J13B.2-168](http://data.lczero.org/files/networks-contrib/J13B.2-168) : testing
 * [J13B.2-158](http://data.lczero.org/files/networks-contrib/J13B.2-158)  
-* [J13B.2-148](http://data.lczero.org/files/networks-contrib/J13B.2-148)  : not yet tested
+* [J13B.2-148](http://data.lczero.org/files/networks-contrib/J13B.2-148) : not yet tested
 * [J13B.2-136](http://data.lczero.org/files/networks-contrib/J13B.2-136) 
 
 3000 fixed node tests against parent net (**ongoing**):
