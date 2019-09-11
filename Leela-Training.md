@@ -78,19 +78,20 @@ last J13 net at LR 0.2: [J13-50](https://mega.nz/#!rAlwxIDJ!jJ3MgmcmWp1o8Ks9A2Fp
 J13B.2 attempt to improve on J13 using the same method as for T40B.4 (there is a J13B.1 but it wasn't very successful, no nets posted). Test results listed after the nets.
 
 * [J13B.2-188] soon
-* [J13B.2-178](http://data.lczero.org/files/networks-contrib/J13B.2-178) : not yet tested
-* [J13B.2-168](http://data.lczero.org/files/networks-contrib/J13B.2-168) : testing
+* [J13B.2-178](http://data.lczero.org/files/networks-contrib/J13B.2-178) : testing
+* [J13B.2-168](http://data.lczero.org/files/networks-contrib/J13B.2-168)
 * [J13B.2-158](http://data.lczero.org/files/networks-contrib/J13B.2-158)  
 * [J13B.2-148](http://data.lczero.org/files/networks-contrib/J13B.2-148) : not yet tested
 * [J13B.2-136](http://data.lczero.org/files/networks-contrib/J13B.2-136) 
 
 3000 fixed node tests against parent net (**ongoing**):
 ```
-   # PLAYER                :  RATING  ERROR  POINTS  PLAYED   (%)    W     L     D
-   1 lc0.net.J13B.2-168    :    12.7    8.6   812.0    1568    52  225   169  1174
-   2 lc0.net.J13B.2-136    :    11.1    6.4  1547.0    3000    52  405   311  2284
-   3 lc0.net.J13B.2-158    :     3.6    5.9  1515.0    3000    51  390   360  2250
-   4 lc0.net.J13-410       :     0.0   ----  3694.0    7568    49  840  1020  5708
+   # PLAYER                :  RATING  ERROR  POINTS  PLAYED   (%)     W     L     D
+   1 lc0.net.J13B.2-136    :    11.1    6.1  1547.0    3000    52   405   311  2284
+   2 lc0.net.J13B.2-168    :     8.2    6.4  1534.5    3000    51   408   339  2253
+   3 lc0.net.J13B.2-178    :     7.1    9.0   764.5    1499    51   210   180  1109
+   4 lc0.net.J13B.2-158    :     3.5    6.4  1515.0    3000    51   390   360  2250
+   5 lc0.net.J13-410       :     0.0   ----  5138.0   10499    49  1190  1413  7896
 ```
 
 ***
