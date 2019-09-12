@@ -78,20 +78,22 @@ last J13 net at LR 0.2: [J13-50](https://mega.nz/#!rAlwxIDJ!jJ3MgmcmWp1o8Ks9A2Fp
 J13B.2 attempt to improve on J13 using the same method as for T40B.4 (there is a J13B.1 but it wasn't very successful, no nets posted). Test results listed after the nets.
 * [J13B.2-200](http://data.lczero.org/files/networks-contrib/J13B.2-200) : not yet tested
 * [J13B.2-188](http://data.lczero.org/files/networks-contrib/J13B.2-188) : not yet tested
-* [J13B.2-178](http://data.lczero.org/files/networks-contrib/J13B.2-178) : testing
+* [J13B.2-178](http://data.lczero.org/files/networks-contrib/J13B.2-178)
 * [J13B.2-168](http://data.lczero.org/files/networks-contrib/J13B.2-168)
 * [J13B.2-158](http://data.lczero.org/files/networks-contrib/J13B.2-158)  
-* [J13B.2-148](http://data.lczero.org/files/networks-contrib/J13B.2-148) : not yet tested
+* [J13B.2-148](http://data.lczero.org/files/networks-contrib/J13B.2-148) : testing
 * [J13B.2-136](http://data.lczero.org/files/networks-contrib/J13B.2-136) 
 
 3000 fixed node tests against parent net (**ongoing**):
 ```
-   # PLAYER                :  RATING  ERROR  POINTS  PLAYED   (%)     W     L     D
-   1 lc0.net.J13B.2-178    :    11.4    6.1  1548.0    3000    52   425   329  2246
-   2 lc0.net.J13B.2-136    :    11.1    6.2  1547.0    3000    52   405   311  2284
-   3 lc0.net.J13B.2-168    :     8.2    6.2  1534.5    3000    51   408   339  2253
-   4 lc0.net.J13B.2-158    :     3.6    6.2  1515.0    3000    51   390   360  2250
-   5 lc0.net.J13-410       :     0.0   ----  5855.5   12000    49  1339  1628  9033
+   # PLAYER                :  RATING  ERROR  POINTS  PLAYED   (%)     W     L      D
+   1 lc0.net.J13B.2-178    :    11.4    6.0  1548.0    3000    52   425   329   2246
+   2 lc0.net.J13B.2-136    :    11.1    6.2  1547.0    3000    52   405   311   2284
+   3 lc0.net.J13B.2-148    :     8.8   11.1   453.0     884    51   122   100    662
+   4 lc0.net.J13B.2-168    :     8.2    6.4  1534.5    3000    51   408   339   2253
+   5 lc0.net.J13B.2-120    :     7.3    6.1  1531.0    3000    51   421   359   2220
+   6 lc0.net.J13B.2-158    :     3.6    6.3  1515.0    3000    51   390   360   2250
+   7 lc0.net.J13-410       :     0.0   ----  7755.5   15884    49  1798  2171  11915
 ```
 
 ***
