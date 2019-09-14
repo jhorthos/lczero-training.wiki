@@ -76,7 +76,7 @@ T40B.4 is is similar to B.1 except for a smaller training batch size. Now comple
 last J13 net at LR 0.2: [J13-50](https://mega.nz/#!rAlwxIDJ!jJ3MgmcmWp1o8Ks9A2FpYJZ-tPwmeZX-k81Xn-aG69Q)
 ***
 J13B.2 attempt to improve on J13 using the same method as for T40B.4 (there is a J13B.1 but it wasn't very successful, no nets posted). Test results listed after the nets.
-```
+
 * [J13B.2-220](http://data.lczero.org/files/networks-contrib/J13B.2-220)
 * [J13B.2-200](http://data.lczero.org/files/networks-contrib/J13B.2-200)
 * [J13B.2-188](http://data.lczero.org/files/networks-contrib/J13B.2-188)
@@ -86,7 +86,7 @@ J13B.2 attempt to improve on J13 using the same method as for T40B.4 (there is a
 * [J13B.2-148](http://data.lczero.org/files/networks-contrib/J13B.2-148)
 * [J13B.2-136](http://data.lczero.org/files/networks-contrib/J13B.2-136) 
 
-3000 fixed node tests against parent net (**ongoing**):
+3000 fixed node tests against parent net:
 ```
    # PLAYER                :  RATING  ERROR   POINTS  PLAYED   (%)     W     L      D
    1 lc0.net.J13B.2-178    :    11.4    6.2   1548.0    3000    52   425   329   2246
