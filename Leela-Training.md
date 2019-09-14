@@ -4,8 +4,8 @@ _[my networks at first used the T# system as on the main training runs, but that
 
 _[the "B" designation indicates a branch from an original reinforcement learning run, usually more like a polish than a branch. example T40B-106.]_
 ***
-J13B nets now complete. Hah. Well I thought they were complete - just realized that J13B.2 slipped through the cracks - finishing now (unlikely to gain much, was already run to very low LR).
-T40B nets now complete through B.4 and I think I have squeezed as much possible; no more T40B nets planned.
+J13B nets now complete.
+T40B nets now complete.
 ***
 **256x20b:** T40B.1 is a continuation of T40 training with experimental training conditions. Starting net is 42770. All T40 training games from LR 0.0007 on were combined into one huge training window (about 12M games) and trained with starting LR 0.002 gradually decreasing to 0.00005. The hypothesis is that normal training on progressive windows learns positions from later games better than earlier ones, and that the megawindow approach will learn evenly (though it discards the benefit of reinforcement enjoyed in the parent T40 run). I also converted to a WDL head and did my usual partial 7-man table base rescoring, so these are possible confounders for interpretation. Nets labeled T40B.1 to indicate branch 1 of T40 training. Pure zero (all training on T40 games). Low node Elo estimates now complete, shown below net links. I removed the older nets - ping me on Discord if you want them (you don't, they aren't as good).
 
@@ -75,9 +75,10 @@ T40B.4 is is similar to B.1 except for a smaller training batch size. Now comple
 
 last J13 net at LR 0.2: [J13-50](https://mega.nz/#!rAlwxIDJ!jJ3MgmcmWp1o8Ks9A2FpYJZ-tPwmeZX-k81Xn-aG69Q)
 ***
-J13B.2 attempt to improve on J13 using the same method as for T40B.4 (there is a J13B.1 but it wasn't very successful, no nets posted). Test results listed after the nets. Training now complete, but initial 3k node testing will take a while longer.
-* [J13B.2-220](http://data.lczero.org/files/networks-contrib/J13B.2-220) : not yet tested
-* [J13B.2-200](http://data.lczero.org/files/networks-contrib/J13B.2-200) : testing
+J13B.2 attempt to improve on J13 using the same method as for T40B.4 (there is a J13B.1 but it wasn't very successful, no nets posted). Test results listed after the nets.
+```
+* [J13B.2-220](http://data.lczero.org/files/networks-contrib/J13B.2-220)
+* [J13B.2-200](http://data.lczero.org/files/networks-contrib/J13B.2-200)
 * [J13B.2-188](http://data.lczero.org/files/networks-contrib/J13B.2-188)
 * [J13B.2-178](http://data.lczero.org/files/networks-contrib/J13B.2-178)
 * [J13B.2-168](http://data.lczero.org/files/networks-contrib/J13B.2-168)
@@ -88,15 +89,16 @@ J13B.2 attempt to improve on J13 using the same method as for T40B.4 (there is a
 3000 fixed node tests against parent net (**ongoing**):
 ```
    # PLAYER                :  RATING  ERROR   POINTS  PLAYED   (%)     W     L      D
-   1 lc0.net.J13B.2-200    :    14.2    8.3    848.0    1631    52   237   172   1222
-   2 lc0.net.J13B.2-178    :    11.4    6.3   1548.0    3000    52   425   329   2246
-   3 lc0.net.J13B.2-136    :    11.1    6.2   1547.0    3000    52   405   311   2284
-   4 lc0.net.J13B.2-148    :    10.1    6.2   1542.5    3000    51   426   341   2233
-   5 lc0.net.J13B.2-188    :     9.2    6.5   1539.0    3000    51   410   332   2258
+   1 lc0.net.J13B.2-178    :    11.4    6.2   1548.0    3000    52   425   329   2246
+   2 lc0.net.J13B.2-136    :    11.1    6.3   1547.0    3000    52   405   311   2284
+   3 lc0.net.J13B.2-148    :    10.1    6.3   1542.5    3000    51   426   341   2233
+   4 lc0.net.J13B.2-200    :    10.1    6.2   1542.5    3000    51   427   342   2231
+   5 lc0.net.J13B.2-188    :     9.2    6.3   1539.0    3000    51   410   332   2258
    6 lc0.net.J13B.2-168    :     8.2    6.4   1534.5    3000    51   408   339   2253
-   7 lc0.net.J13B.2-120    :     7.3    6.4   1531.0    3000    51   421   359   2220
-   8 lc0.net.J13B.2-158    :     3.6    6.1   1515.0    3000    51   390   360   2250
-   9 lc0.net.J13-410       :     0.0   ----  11026.0   22631    49  2543  3122  16966
+   7 lc0.net.J13B.2-220    :     7.6    6.4   1472.0    2882    51   401   339   2142
+   8 lc0.net.J13B.2-120    :     7.3    6.2   1531.0    3000    51   421   359   2220
+   9 lc0.net.J13B.2-158    :     3.6    6.3   1515.0    3000    51   390   360   2250
+  10 lc0.net.J13-410       :     0.0   ----  13110.5   26882    49  3052  3713  20117
 ```
 
 ***
