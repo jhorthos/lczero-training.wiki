@@ -4,7 +4,7 @@ _[my networks at first used the T# system as on the main training runs, but that
 
 _[the "B" designation indicates a branch from an original reinforcement learning run, usually more like a polish than a branch. example T40B-106.]_
 ***
-J13B.2 nets now complete, started a cyclical LR training J13B.3 with plan otherwise similar to J13B.2 (megawindow of all lowest LRs T50 games, parent net from J13 training).
+J13B.2 nets are now complete, but have started a cyclical LR training J13B.3 with plan otherwise similar to J13B.2 (megawindow of all lowest LRs T50 games, parent net from J13 training).
 T40B nets now complete.
 ***
 **320x24b:** J13B.3 is from cyclical LR training on a megawindow of lowest LR T40 games. The cycle is 20k training steps long and has a high LR of 0.0005 and a low of 0.00002, with exponential decay from high to low point. Starting at step 40k nets will be posted at each LR low point, once every 20k steps.
