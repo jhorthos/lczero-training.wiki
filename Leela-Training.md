@@ -4,8 +4,11 @@ _[my networks at first used the T# system as on the main training runs, but that
 
 _[the "B" designation indicates a branch from an original reinforcement learning run, usually more like a polish than a branch. example T40B-106.]_
 ***
-J13B nets now complete.
+J13B.2 nets now complete, started a cyclical LR training J13B.3 with plan otherwise similar to J13B.2 (megawindow of all lowest LRs T50 games, parent net from J13 training).
 T40B nets now complete.
+***
+**320x24b:** J13B.3 is from cyclical LR training on a megawindow of lowest LR T40 games. The cycle is 20k training steps long and has a high LR of 0.0005 and a low of 0.00002, with exponential decay from high to low point. Starting at step 40k nets will be posted at each LR low point, once every 20k steps.
+* [J13B.3-40](http://data.lczero.org/files/networks-contrib/J13B.3-40)
 ***
 **256x20b:** T40B.1 is a continuation of T40 training with experimental training conditions. Starting net is 42770. All T40 training games from LR 0.0007 on were combined into one huge training window (about 12M games) and trained with starting LR 0.002 gradually decreasing to 0.00005. The hypothesis is that normal training on progressive windows learns positions from later games better than earlier ones, and that the megawindow approach will learn evenly (though it discards the benefit of reinforcement enjoyed in the parent T40 run). I also converted to a WDL head and did my usual partial 7-man table base rescoring, so these are possible confounders for interpretation. Nets labeled T40B.1 to indicate branch 1 of T40 training. Pure zero (all training on T40 games). Low node Elo estimates now complete, shown below net links. I removed the older nets - ping me on Discord if you want them (you don't, they aren't as good).
 
