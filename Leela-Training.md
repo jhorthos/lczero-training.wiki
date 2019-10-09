@@ -18,6 +18,7 @@ T40B nets now complete.
 * [J13B.3-40](http://data.lczero.org/files/networks-contrib/J13B.3-40)
 ***
 **320x24b:** J13B.4 is from cyclical LR training on a megawindow of lowest LR T40 games. It is similar to J13B.3 except that the peak LR is much higher (0.002) and the cycle is longer (30k steps).
+* [J13B.4-120](http://data.lczero.org/files/networks-contrib/J13B.4-120)
 * [J13B.4-90](http://data.lczero.org/files/networks-contrib/J13B.4-90)
 * [J13B.4-60](http://data.lczero.org/files/networks-contrib/J13B.4-60)
 ***
