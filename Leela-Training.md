@@ -8,6 +8,8 @@ J13B.2 nets are now complete, but have started a cyclical LR training J13B.3 wit
 T40B nets now complete.
 ***
 **320x24b:** J13B.3 is from cyclical LR training on a megawindow of lowest LR T40 games. The cycle is 20k training steps long and has a high LR of 0.0005 and a low of 0.00002, with exponential decay from high to low point. The peak LR decays slightly each cycle. Starting at step 40k nets will be posted at each LR low point (one every 20k steps).
+COMPLETED
+* [J13B.3-200](http://data.lczero.org/files/networks-contrib/J13B.3-200)
 * [J13B.3-180](http://data.lczero.org/files/networks-contrib/J13B.3-180)
 * [J13B.3-160](http://data.lczero.org/files/networks-contrib/J13B.3-160)
 * [J13B.3-140](http://data.lczero.org/files/networks-contrib/J13B.3-140)
