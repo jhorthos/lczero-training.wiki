@@ -4,7 +4,10 @@ _[my networks at first used the T# system as on the main training runs, but that
 
 _[the "B" designation indicates a branch from an original reinforcement learning run, usually more like a polish than a branch. example T40B-106.]_
 ***
-T40B nets are now complete and all J13 nets other than J13B.4 are complete.
+T40B and J13 nets are now complete.
+***
+**256x20b:** J48 is a follow-along training using T60 games as they progress. It is currently on LR 0.015 and is nearly up to date with T60 games. More nets will appear as T60 progresses. 
+* [J48-160](http://data.lczero.org/files/networks-contrib/J48-160)
 ***
 **320x24b:** J13B.3 is from cyclical LR training on a megawindow of lowest LR T40 games. The cycle is 20k training steps long and has a high LR of 0.0005 and a low of 0.00002, with exponential decay from high to low point. The peak LR decays slightly each cycle. Starting at step 40k nets will be posted at each LR low point (one every 20k steps).
 COMPLETED
