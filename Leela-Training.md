@@ -83,12 +83,10 @@ T40B.4 is is similar to B.1 except for a smaller training batch size. Now comple
 ***
 
 **192x16b:** 192 filters, 16 blocks, SE (ratio 6), WDL value head, conv policy head, trained on T40 games
-* [J20-460](https://mega.nz/#!rY10lagZ!PvXMqcuH65XrJVrugLJpKLL-A6gunyc2x8pFd0ATOz4)  - training complete
-* [J20-450](https://mega.nz/#!OQs2jQDZ!2ic2oKmWqIhZ8FSIp8W3fJNyODjC-HgcBKsCpOkvtag)
-* [J20-440](https://mega.nz/#!qddT2ATA!x35YNBm_4wUj7w9Cl5OidW4ZZuMO5-ibmVE17r4-Wj8)
-* [J20-400](https://mega.nz/#!zAVElQgQ!ELw33bacUmF3ZCCmznRHUNxFk7n2YgoMDE-q-glXKH4)
-* [J20-380](https://mega.nz/#!iZtGGKQa!KJRCdiNHMsPGsN1tbW3xZx82y5inULUOntTewh5SBiI)
-* [J20-340](https://mega.nz/#!6dlmGaYT!I2rL14xiGrGIA1KQMFXorlHaH3Y8JPo7AB6_IO9cS_U)
+* [J20-460](http://data.lczero.org/files/networks-contrib/J20-460)  - training complete
+* [J20-450](http://data.lczero.org/files/networks-contrib/J20-450)
+* [J20-440](http://data.lczero.org/files/networks-contrib/J20-440)
+* [J20-400](http://data.lczero.org/files/networks-contrib/J20-400)
 ***
 **320x24b:** 320 filters, 24 blocks, SE (ratio 10), WDL head head, conv policy head, trained on T40 games, training complete. Also known as the 'Terminator' series. Removed rarely used nets - available by request. 410 is likely the best. 
 * [J13-410](http://data.lczero.org/files/networks-contrib/J13-410)
