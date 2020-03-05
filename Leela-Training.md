@@ -5,6 +5,10 @@ _[my networks at first used the T# system as on the main training runs, but that
 _[the "B" designation indicates a branch from an original reinforcement learning run, usually more like a polish than a branch. example T40B-106.]_
 ***
 **192x16b**: extension of J20 training (which was trained on T40 games), trained on T60 games.
+* [J64-120](http://data.lczero.org/files/networks-contrib/J64-120)
+* [J64-130](http://data.lczero.org/files/networks-contrib/J64-130)
+* [J64-140](http://data.lczero.org/files/networks-contrib/J64-140)
+* [J64-150](http://data.lczero.org/files/networks-contrib/J64-150)
 
 800 node match testing, clearly improved:
 ```
