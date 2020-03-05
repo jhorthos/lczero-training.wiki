@@ -4,7 +4,18 @@ _[my networks at first used the T# system as on the main training runs, but that
 
 _[the "B" designation indicates a branch from an original reinforcement learning run, usually more like a polish than a branch. example T40B-106.]_
 ***
-T40B and J13 nets are now complete.
+**192x16b**: extension of J20 training (which was trained on T40 games), trained on T60 games.
+
+800 node match testing, clearly improved:
+```
+   # PLAYER             :  RATING  ERROR  POINTS  PLAYED   (%)     W     L     D  D(%) 
+   1 lc0.net.J64-140    :    49.9    7.2  2277.5    4000    57  1147   592  2261    57 
+   2 lc0.net.J64-130    :    48.8    7.1  2271.5    4000    57  1134   591  2275    57 
+   3 lc0.net.J64-150    :    44.9    7.0  2250.0    4000    56  1111   611  2278    57 
+   4 lc0.net.J64-120    :    42.2    7.3  2235.0    4000    56  1125   655  2220    56 
+   5 lc0.net.J20-400    :     0.0   ----  6966.0   16000    44  2449  4517  9034    56
+```
+
 ***
 **256x20b:** J48 is a follow-along training using T60 games as they progress. It is currently on LR 0.015 and is nearly up to date with T60 games. More nets will appear as T60 progresses. 
 * [J48-160](http://data.lczero.org/files/networks-contrib/J48-160)
