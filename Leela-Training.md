@@ -11,7 +11,7 @@ _[the "B" designation indicates a branch from an original reinforcement learning
 * [J64-150](http://data.lczero.org/files/networks-contrib/J64-150)
 * [J64-180](http://data.lczero.org/files/networks-contrib/J64-180)
 
-800 node match testing, clearly improved:
+800 node match testing (J20-400 parent net):
 ```
    # PLAYER             :  RATING  ERROR  POINTS  PLAYED   (%)     W     L      D  D(%)  CFS(%)
    1 lc0.net.J64-180    :    64.5    7.4  2357.0    4000    59  1215   501   2284    57     100
