@@ -10,6 +10,7 @@ _[the "B" designation indicates a branch from an original reinforcement learning
 * [J64-140](http://data.lczero.org/files/networks-contrib/J64-140)
 * [J64-150](http://data.lczero.org/files/networks-contrib/J64-150)
 * [J64-180](http://data.lczero.org/files/networks-contrib/J64-180)
+* [J64-210](http://data.lczero.org/files/networks-contrib/J64-210)
 
 800 node match testing (J20-400 parent net):
 ```
