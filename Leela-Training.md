@@ -4,7 +4,7 @@ _[my networks at first used the T# system as on the main training runs, but that
 
 _[the "B" designation indicates a branch from an original reinforcement learning run, usually more like a polish than a branch. example T40B-106.]_
 ***
-**J90 384x30b**: starting net is sv_384x30-t60-3010, training on T60 games from 2020-03-09 onward, all at lower LR than SV is using. the purpose is to test whether extended training at very low LR continues to improve a large network. Will post every 20k steps (4096 batch size). Current LR is 0.0002, which will eventually be reduced to 0.0001 or lower.
+**J90 384x30b**: starting net is sv_384x30-t60-3010, training on T60 games from 2020-03-09 onward, all at lower LR than SV is using. the purpose is to test whether extended training at very low LR continues to improve a large network. Will post every 20k steps (4096 batch size). Current LR is 0.0002, which will eventually be reduced to 0.0001 or lower. Training window 10 million games, possibly growing to 20 million later.
 * J90-20 (posting on July 6)
 ***
 
