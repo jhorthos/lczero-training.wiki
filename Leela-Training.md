@@ -9,6 +9,7 @@ _[the "B" designation indicates a branch from an original reinforcement learning
   * fc=0.64435
 * [J90-20](http://data.lczero.org/files/networks-contrib/J90-20)
 * [J90-40](http://data.lczero.org/files/networks-contrib/J90-40)
+  * fc=0.64945
 * [J90-60](http://data.lczero.org/files/networks-contrib/J90-60)
 
 (further nets at 20k step intervals should appear approximately one every three days)
