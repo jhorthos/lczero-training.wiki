@@ -5,7 +5,7 @@ _[my networks at first used the T# system as on the main training runs, but that
 _[the "B" designation indicates a branch from an original reinforcement learning run, usually more like a polish than a branch. example T40B-106.]_
 ***
 **NEW  J90 384x30b**: with starting net sv_384x30-t60-3010, J90 is training on T60 games from 2020-03-09 onward, all at lower LR than SV is currently using. The purpose is to test whether extended training at very low LR continues to improve a large network. I will post every 20k steps (4096 batch size) initially, probably less later in the run. Current LR is 0.0002, which will eventually be reduced to 0.0001 or lower. Training window is 10 million games, possibly growing to 20 million later. [J90 training parameters](https://github.com/jhorthos/lczero-training/wiki/J90.yaml). Fraction correct is a position test on 209k problems, with +/-0.002 expected sampling error (2 sd).
-* parent net sv_384x30-t60-3010    0.64435
+* sv_384x30-t60-3010    0.64435
 * [J90-20](http://data.lczero.org/files/networks-contrib/J90-20)
 * [J90-40](http://data.lczero.org/files/networks-contrib/J90-40)
 * [J90-60](http://data.lczero.org/files/networks-contrib/J90-60)
