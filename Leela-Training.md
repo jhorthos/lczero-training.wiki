@@ -10,8 +10,8 @@ _[the "B" designation indicates a branch from an original reinforcement learning
 * [J90-20](http://data.lczero.org/files/networks-contrib/J90-20)
 * [J90-40](http://data.lczero.org/files/networks-contrib/J90-40)
   * fc=0.64945
-* [J90-60](http://data.lczero.org/files/networks-contrib/J90-60)
-* [J90-78](http://data.lczero.org/files/networks-contrib/J90-78)
+* [J90-60](http://data0.lczero.org/files/networks-contrib/J90-60)
+* [J90-78](http://data0.lczero.org/files/networks-contrib/J90-78)
 
 (NOTE: after training of J90-78 I switched to the Tensorflow2 training pipeline. New net releases will be delayed for a few days while I make sure everything is working properly)
 ***
