@@ -15,7 +15,7 @@ Training with Tensorflow2 is now functional, but new J90 nets are on hold while 
   * fc=0.64945
 * [J90-60](http://data0.lczero.org/files/networks-contrib/J90-60)
 * [J90-78](http://storage.lczero.org/files/networks-contrib/J90-78)
-
+J91:
 * [J91-20](http://data.lczero.org/files/networks-contrib/J91-20)
 ***
 
