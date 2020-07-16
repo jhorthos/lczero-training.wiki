@@ -8,6 +8,7 @@ _[the "B" designation indicates a branch from an original reinforcement learning
 
 Training with Tensorflow2 is now functional, but new J90 nets are on hold while I test removing training on Q (q_ratio=0, called J91). All other training conditions are the same.
 
+J90 (q_ratio=0.2):
 * sv_384x30-t60-3010
   * fc=0.64435
 * [J90-20](http://data.lczero.org/files/networks-contrib/J90-20)
@@ -16,7 +17,7 @@ Training with Tensorflow2 is now functional, but new J90 nets are on hold while 
 * [J90-60](http://data0.lczero.org/files/networks-contrib/J90-60)
 * [J90-78](http://storage.lczero.org/files/networks-contrib/J90-78)
 
-J91:
+J91 (q_ratio=0.0):
 * [J91-20](http://data.lczero.org/files/networks-contrib/J91-20)
 ***
 
