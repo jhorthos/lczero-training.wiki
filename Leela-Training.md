@@ -21,6 +21,7 @@ J91 (q_ratio=0.0):
 * [J91-60](http://data.lczero.org/files/networks-contrib/J91-60)
 * [J91-80](http://data.lczero.org/files/networks-contrib/J91-80)
 * [J91-100](http://data.lczero.org/files/networks-contrib/J91-100)
+* [J91-150](http://data.lczero.org/files/networks-contrib/J91-150)
 ***
 
 
