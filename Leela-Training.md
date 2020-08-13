@@ -6,6 +6,7 @@ _[the "B" designation indicates a branch from an original reinforcement learning
 
 J92 (q_ratio=0.0):
 * [J92-70](http://data.lczero.org/files/networks-contrib/J91-70)
+
 testing so far (1000 nodes) vs Stockfish_20061707 (2.2M nodes):
 ```
    # PLAYER            :  RATING  ERROR   POINTS  PLAYED   (%)      W      L      D  D(%)  CFS(%)
