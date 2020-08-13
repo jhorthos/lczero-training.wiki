@@ -9,14 +9,15 @@ J92 (q_ratio=0.0, LR 0.0006, has MLH head):
 testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except 6-man TB:
 ```
    # PLAYER            :  RATING  ERROR  PLAYED   (%)      W      L      D  CFS(%)
-   1 lc0.net.J92-70    :     7.7    5.2    8000    51   1954   1782   4264      95
+   1 lc0.net.J92-70    :     7.7    5.1    8000    51   1954   1782   4264      96
    2 lc0.net.J92-55    :     1.3    5.3    8000    50   1912   1882   4206      69
-   3 SF11.5            :     0.0   ----   51058    50  12210  11754  27094      80
-   4 lc0.net.J92-40    :    -2.3    5.3    8000    50   1862   1913   4225      85
+   3 SF11.5            :     0.0   ----   51746    50  12386  11895  27465      80
+   4 lc0.net.J92-40    :    -2.3    5.4    8000    50   1862   1913   4225      85
    5 lc0.net.J92-25    :    -6.3    5.3    8000    49   1794   1934   4272      56
-   6 lc0.net.J92-20    :    -6.9    5.3    8000    49   1790   1943   4267      75
-   7 lc0.net.SV4300    :    -9.5    5.2    8000    49   1770   1982   4248      68  << parent net
-   8 lc0.net.SV4585    :   -12.0    8.5    3058    48    672    774   1612     ---  still running
+   6 lc0.net.J92-20    :    -6.9    5.4    8000    49   1790   1943   4267      76
+   7 lc0.net.SV4300    :    -9.5    5.3    8000    49   1770   1982   4248      77  << parent net
+   8 lc0.net.SV4585    :   -13.1    7.9    3746    48    813    950   1983     ---  still running
+
 ```
 ***
 **J90 and J91 384x30b**: with starting net sv_384x30-t60-3010, J90 is training on T60 games from 2020-03-09 onward, all at lower LR than SV is currently using. The purpose is to test whether extended training at very low LR continues to improve a large network. Currently has no moves left head; MLH will be added when the MLH training games are reached. I will post every 20k steps (4096 batch size) initially. Current LR is 0.0002, which might eventually be reduced to 0.0001 or lower. Training window is 10 million games, possibly growing to 20 million later. [J90 training parameters](https://github.com/jhorthos/lczero-training/wiki/J90.yaml). Fraction correct (fc) is from a 1k node position test on 209k problems, with +/-0.002 expected sampling error (2 sd).
