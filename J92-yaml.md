@@ -1,4 +1,4 @@
-%YAML 1.2
+```%YAML 1.2
 ---
 
 # continued training from 384x30-t60-4300 posted 2020-07-01
@@ -73,4 +73,4 @@ model:
   value: 'wdl'                         # should also be default
   moves_left: 'v1'                     
   input_type: 'classic'
-...
+...```
