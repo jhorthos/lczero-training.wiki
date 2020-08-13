@@ -1,7 +1,7 @@
 # Network Links 
 
 ***
-**J92 NEW:** starting with net sv_384x30-t60-4300, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 15k steps per 4 million game window. Nearly caught up to new T60 games now.
+**J92 384x30b NEW:** starting with net sv_384x30-t60-4300, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 15k steps per 4 million game window. Nearly caught up to new T60 games now.
 
 J92 (q_ratio=0.0, LR 0.0006, has MLH head):
 * [J92-70](http://data.lczero.org/files/networks-contrib/J91-70)
