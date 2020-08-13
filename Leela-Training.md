@@ -4,10 +4,10 @@ _[the "B" designation indicates a branch from an original reinforcement learning
 ***
 ** NEW J92**: starting with net sv_384x30-t60-4300, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 15k steps per 4 million game window.
 
-J92 (q_ratio=0.0):
+J92 (q_ratio=0.0, LR 0.0006, has MLH head):
 * [J92-70](http://data.lczero.org/files/networks-contrib/J91-70)
 
-testing so far (1000 nodes) vs Stockfish_20061707 (2.2M nodes):
+testing so far (1000 nodes) vs Stockfish_20061707 (2.2M nodes), all default except 6-man TB:
 ```
    # PLAYER            :  RATING  ERROR   POINTS  PLAYED   (%)      W      L      D  D(%)  CFS(%)
    1 lc0.net.J92-70    :     7.7    5.2   4086.0    8000    51   1954   1782   4264    53      95
