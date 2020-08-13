@@ -17,7 +17,7 @@ testing so far (1000 nodes) vs Stockfish_20061707 (2.2M nodes), all default exce
    5 lc0.net.J92-25    :    -6.3    5.3    8000    49   1794   1934   4272      56
    6 lc0.net.J92-20    :    -6.9    5.3    8000    49   1790   1943   4267      75
    7 lc0.net.SV4300    :    -9.5    5.2    8000    49   1770   1982   4248      68  << parent net
-   8 lc0.net.SV4585    :   -12.0    8.5    3058    48    672    774   1612     ---
+   8 lc0.net.SV4585    :   -12.0    8.5    3058    48    672    774   1612     ---  still running
 ```
 
 **J90 and J91 384x30b**: with starting net sv_384x30-t60-3010, J90 is training on T60 games from 2020-03-09 onward, all at lower LR than SV is currently using. The purpose is to test whether extended training at very low LR continues to improve a large network. Currently has no moves left head; MLH will be added when the MLH training games are reached. I will post every 20k steps (4096 batch size) initially. Current LR is 0.0002, which might eventually be reduced to 0.0001 or lower. Training window is 10 million games, possibly growing to 20 million later. [J90 training parameters](https://github.com/jhorthos/lczero-training/wiki/J90.yaml). Fraction correct (fc) is from a 1k node position test on 209k problems, with +/-0.002 expected sampling error (2 sd).
