@@ -2,7 +2,7 @@
 
 _[the "B" designation indicates a branch from an original reinforcement learning run, usually more like a polish than a branch. example T40B-106.]_
 ***
-** NEW J92**: starting with net sv_384x30-t60-4300, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 15k steps per 4 million game window.
+**J92 NEW:** starting with net sv_384x30-t60-4300, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 15k steps per 4 million game window.
 
 J92 (q_ratio=0.0, LR 0.0006, has MLH head):
 * [J92-70](http://data.lczero.org/files/networks-contrib/J91-70)
@@ -20,7 +20,7 @@ testing so far (1000 nodes) vs Stockfish_20061707 (2.2M nodes), all default exce
    8 lc0.net.SV4585    :   -13.9    8.9   1311.5    2729    48    591    697   1441    53     ---
 ```
 
-** J90 and J91 384x30b**: with starting net sv_384x30-t60-3010, J90 is training on T60 games from 2020-03-09 onward, all at lower LR than SV is currently using. The purpose is to test whether extended training at very low LR continues to improve a large network. Currently has no moves left head; MLH will be added when the MLH training games are reached. I will post every 20k steps (4096 batch size) initially. Current LR is 0.0002, which might eventually be reduced to 0.0001 or lower. Training window is 10 million games, possibly growing to 20 million later. [J90 training parameters](https://github.com/jhorthos/lczero-training/wiki/J90.yaml). Fraction correct (fc) is from a 1k node position test on 209k problems, with +/-0.002 expected sampling error (2 sd).
+**J90 and J91 384x30b**: with starting net sv_384x30-t60-3010, J90 is training on T60 games from 2020-03-09 onward, all at lower LR than SV is currently using. The purpose is to test whether extended training at very low LR continues to improve a large network. Currently has no moves left head; MLH will be added when the MLH training games are reached. I will post every 20k steps (4096 batch size) initially. Current LR is 0.0002, which might eventually be reduced to 0.0001 or lower. Training window is 10 million games, possibly growing to 20 million later. [J90 training parameters](https://github.com/jhorthos/lczero-training/wiki/J90.yaml). Fraction correct (fc) is from a 1k node position test on 209k problems, with +/-0.002 expected sampling error (2 sd).
 
 Training will continue on J91 (J90 is stopped). There should be a new 20k step network approximately every 2 days. Changes are slow but I am fairly sure real, will post once every 50k steps after J91-100.
 
