@@ -9,15 +9,15 @@ J92 (q_ratio=0.0, LR 0.0006, has MLH head):
 
 testing so far (1000 nodes) vs Stockfish_20061707 (2.2M nodes), all default except 6-man TB:
 ```
-   # PLAYER            :  RATING  ERROR   POINTS  PLAYED   (%)      W      L      D  D(%)  CFS(%)
-   1 lc0.net.J92-70    :     7.7    5.2   4086.0    8000    51   1954   1782   4264    53      95
-   2 lc0.net.J92-55    :     1.3    5.4   4015.0    8000    50   1912   1882   4206    53      69
-   3 SF11.5            :     0.0   ----  25594.5   50729    50  12133  11673  26923    53      82
-   4 lc0.net.J92-40    :    -2.3    5.0   3974.5    8000    50   1862   1913   4225    53      86
-   5 lc0.net.J92-25    :    -6.3    5.3   3930.0    8000    49   1794   1934   4272    53      56
-   6 lc0.net.J92-20    :    -6.9    5.5   3923.5    8000    49   1790   1943   4267    53      75
-   7 lc0.net.SV4300    :    -9.5    5.3   3894.0    8000    49   1770   1982   4248    53      80  << parent net
-   8 lc0.net.SV4585    :   -13.9    8.9   1311.5    2729    48    591    697   1441    53     ---
+   # PLAYER            :  RATING  ERROR   (%)      W      L      D  D(%)  CFS(%)
+   1 lc0.net.J92-70    :     7.7    5.3    51   1954   1782   4264    53      95
+   2 lc0.net.J92-55    :     1.3    5.1    50   1912   1882   4206    53      70
+   3 SF11.5            :     0.0   ----    50  12165  11710  26991    53      80
+   4 lc0.net.J92-40    :    -2.3    5.3    50   1862   1913   4225    53      86
+   5 lc0.net.J92-25    :    -6.3    5.3    49   1794   1934   4272    53      56
+   6 lc0.net.J92-20    :    -6.9    5.2    49   1790   1943   4267    53      76
+   7 lc0.net.SV4300    :    -9.5    5.3    49   1770   1982   4248    53      72  << parent net
+   8 lc0.net.SV4585    :   -12.6    8.7    48    628    729   1509    53     ---
 ```
 
 **J90 and J91 384x30b**: with starting net sv_384x30-t60-3010, J90 is training on T60 games from 2020-03-09 onward, all at lower LR than SV is currently using. The purpose is to test whether extended training at very low LR continues to improve a large network. Currently has no moves left head; MLH will be added when the MLH training games are reached. I will post every 20k steps (4096 batch size) initially. Current LR is 0.0002, which might eventually be reduced to 0.0001 or lower. Training window is 10 million games, possibly growing to 20 million later. [J90 training parameters](https://github.com/jhorthos/lczero-training/wiki/J90.yaml). Fraction correct (fc) is from a 1k node position test on 209k problems, with +/-0.002 expected sampling error (2 sd).
