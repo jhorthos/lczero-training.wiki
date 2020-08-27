@@ -4,8 +4,8 @@
 **J92 384x30b NEW:** starting with net sv_384x30-t60-4300, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. Caught up to new T60 games now so new nets will appear less often.
 
 J92 (q_ratio=0.0, LR 0.0006, has MLH head):
-* [J92-70] <https://mega.nz/file/TZ9BHbgS#5TTVhUggad1P1E4wwd3PZha-k_aSjwizFE63V2CrkFc>
-* [J92-100] <https://storage.lczero.org/files/networks-contrib/J92-100> or <https://mega.nz/file/yI9ykQhQ#cU9gZrDuCxP9CN8J3oTcaBG7dVBKwVMU_eSWNP7NJNM>
+* [J92-70] (https://mega.nz/file/TZ9BHbgS#5TTVhUggad1P1E4wwd3PZha-k_aSjwizFE63V2CrkF)
+* [J92-100] (https://storage.lczero.org/files/networks-contrib/J92-100) 
 
 testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except 6-man TB:
 ```
