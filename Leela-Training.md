@@ -28,7 +28,9 @@ testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except
   13 lc0.net.SV4619     :   -14.6    5.2    8000    48   1710   2035   4255    53     ---
 ```
 ***
-**T60B.7 320x24b:** starting with net 63990, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. Nearly identical to J92 except for the net size.
+**T60B.7 320x24b:** T60 branch (there were 6 previous runs, hence the 7). Starting with net 63990, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. Nearly identical to J92 except for the net size.
+
+No nets yet, coming soon.
 
 ***
 **J90 and J91 384x30b**: with starting net sv_384x30-t60-3010, J90 is training on T60 games from 2020-03-09 onward, all at lower LR than SV is currently using. The purpose is to test whether extended training at very low LR continues to improve a large network. Currently has no moves left head; MLH will be added when the MLH training games are reached. I will post every 20k steps (4096 batch size) initially. Current LR is 0.0002, which might eventually be reduced to 0.0001 or lower. Training window is 10 million games, possibly growing to 20 million later. [J90 training parameters](https://github.com/jhorthos/lczero-training/wiki/J90.yaml). Fraction correct (fc) is from a 1k node position test on 209k problems, with +/-0.002 expected sampling error (2 sd).
