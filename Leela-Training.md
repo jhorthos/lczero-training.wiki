@@ -31,6 +31,7 @@ testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except
 **T60B.7 320x24b:** T60 branch (there were 6 previous runs, hence the 7). Starting with net 63990, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. Nearly identical to J92 except for the net size.
 
 No posted nets yet, coming soon. I can send early nets to anyone interested - ping me on Discord.
+
 T60B.7-90 coming shortly. :-)
 
 ***
