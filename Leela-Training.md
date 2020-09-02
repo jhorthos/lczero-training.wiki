@@ -8,7 +8,7 @@ J92 (q_ratio=0.0, LR 0.0006, has MLH head):
 * [J92-70](https://mega.nz/file/TZ9BHbgS#5TTVhUggad1P1E4wwd3PZha-k_aSjwizFE63V2CrkFc)
 * [J92-100](https://storage.lczero.org/files/networks-contrib/J92-100) 
 * [J92-115](https://mega.nz/file/yV01EK6D#jyXFQlcA4onEoa0B_aPk7mCLGDz3uPDfX6pHY-3vA1M)
-
+J92-130 training started, should appear on 09-04 - testing welcome in time for Sufi (hopefully)
 
 testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except 6-man TB:
 ```
