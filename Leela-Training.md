@@ -1,6 +1,6 @@
 # Network Links 
 
-Note: A new run with T60-sized net is added below J92.
+Note: A new run with T60-sized net is added below J92. First T60B.7 net now posted.
 ***
 **J92 384x30b:** starting with net sv_384x30-t60-4300, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. Caught up to new T60 games now so new nets will appear less often. J92-120 is now removed, training will continue from J92-115 and nets will continue to be updated every 15k steps.
 
@@ -29,9 +29,7 @@ testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except
 ```
 ***
 **T60B.7 320x24b:** T60 branch (there were 6 previous runs, hence the 7). Starting with net 63990, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. Nearly identical to J92 except for the net size.
-
-No posted nets yet, coming soon. I can send early nets to anyone interested - ping me on Discord.  
-T60B.7-90 coming shortly. :-)
+* [T60B.7-90]https://mega.nz/file/KdkXlTQC#_Hn4JVi-yjYQXnyCn5IkpNq5NvAOB4UU3TuuAjpQUCc)
 
 ***
 **J90 and J91 384x30b**: with starting net sv_384x30-t60-3010, J90 is training on T60 games from 2020-03-09 onward, all at lower LR than SV is currently using. The purpose is to test whether extended training at very low LR continues to improve a large network. Currently has no moves left head; MLH will be added when the MLH training games are reached. I will post every 20k steps (4096 batch size) initially. Current LR is 0.0002, which might eventually be reduced to 0.0001 or lower. Training window is 10 million games, possibly growing to 20 million later. [J90 training parameters](https://github.com/jhorthos/lczero-training/wiki/J90.yaml). Fraction correct (fc) is from a 1k node position test on 209k problems, with +/-0.002 expected sampling error (2 sd).
