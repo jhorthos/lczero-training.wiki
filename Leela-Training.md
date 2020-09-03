@@ -84,29 +84,29 @@ J91 (q_ratio=0.0):
 **320x24b:** J13B.3 is from cyclical LR training on a megawindow of lowest LR T40 games. The cycle is 20k training steps long and has a high LR of 0.0005 and a low of 0.00002, with exponential decay from high to low point. The peak LR decays slightly each cycle. Starting at step 40k nets will be posted at each LR low point (one every 20k steps).
 COMPLETED
 * [J13B.3-200](http://storage.lczero.org/files/networks-contrib/J13B.3-200)
-* [J13B.3-180](http://data.lczero.org/files/networks-contrib/J13B.3-180)
-* [J13B.3-160](http://data.lczero.org/files/networks-contrib/J13B.3-160)
-* [J13B.3-140](http://data.lczero.org/files/networks-contrib/J13B.3-140)
-* [J13B.3-120](http://data.lczero.org/files/networks-contrib/J13B.3-120)
-* [J13B.3-100](http://data.lczero.org/files/networks-contrib/J13B.3-100)
-* [J13B.3-80](http://data.lczero.org/files/networks-contrib/J13B.3-80)
-* [J13B.3-60](http://data.lczero.org/files/networks-contrib/J13B.3-60)
-* [J13B.3-40](http://data.lczero.org/files/networks-contrib/J13B.3-40)
+* [J13B.3-180](http://storage.lczero.org/files/networks-contrib/J13B.3-180)
+* [J13B.3-160](http://storage.lczero.org/files/networks-contrib/J13B.3-160)
+* [J13B.3-140](http://storage.lczero.org/files/networks-contrib/J13B.3-140)
+* [J13B.3-120](http://storage.lczero.org/files/networks-contrib/J13B.3-120)
+* [J13B.3-100](http://storage.lczero.org/files/networks-contrib/J13B.3-100)
+* [J13B.3-80](http://storage.lczero.org/files/networks-contrib/J13B.3-80)
+* [J13B.3-60](http://storage.lczero.org/files/networks-contrib/J13B.3-60)
+* [J13B.3-40](http://storage.lczero.org/files/networks-contrib/J13B.3-40)
 ***
 **320x24b:** J13B.4 is from cyclical LR training on a megawindow of lowest LR T40 games. It is similar to J13B.3 except that the peak LR is much higher (0.002) and the cycle is longer (30k steps).
-* [J13B.4-150](http://data.lczero.org/files/networks-contrib/J13B.4-150)
-* [J13B.4-120](http://data.lczero.org/files/networks-contrib/J13B.4-120)
-* [J13B.4-90](http://data.lczero.org/files/networks-contrib/J13B.4-90)
-* [J13B.4-60](http://data.lczero.org/files/networks-contrib/J13B.4-60)
+* [J13B.4-150](http://storage.lczero.org/files/networks-contrib/J13B.4-150)
+* [J13B.4-120](http://storage.lczero.org/files/networks-contrib/J13B.4-120)
+* [J13B.4-90](http://storage.lczero.org/files/networks-contrib/J13B.4-90)
+* [J13B.4-60](http://storage.lczero.org/files/networks-contrib/J13B.4-60)
 ***
 **256x20b:** T40B.1 is a continuation of T40 training with experimental training conditions. Starting net is 42770. All T40 training games from LR 0.0007 on were combined into one huge training window (about 12M games) and trained with starting LR 0.002 gradually decreasing to 0.00005. The hypothesis is that normal training on progressive windows learns positions from later games better than earlier ones, and that the megawindow approach will learn evenly (though it discards the benefit of reinforcement enjoyed in the parent T40 run). I also converted to a WDL head and did my usual partial 7-man table base rescoring, so these are possible confounders for interpretation. Nets labeled T40B.1 to indicate branch 1 of T40 training. Pure zero (all training on T40 games). Low node Elo estimates now complete, shown below net links. I removed the older nets - ping me on Discord if you want them (you don't, they aren't as good).
 
 T40B.1 TRAINING FINISHED net 106 is the last net
-* [T40B.1-106](http://data.lczero.org/files/networks-contrib/T40B.1-106)
-* [T40B.1-102](http://data.lczero.org/files/networks-contrib/T40B.1-102)
-* [T40B.1-98](http://data.lczero.org/files/networks-contrib/T40B.1-98)
-* [T40B.1-94](http://data.lczero.org/files/networks-contrib/T40B.1-94)
-* [T40B.1-86](http://data.lczero.org/files/networks-contrib/T40B.1-86)
+* [T40B.1-106](http://storage.lczero.org/files/networks-contrib/T40B.1-106)
+* [T40B.1-102](http://storage.lczero.org/files/networks-contrib/T40B.1-102)
+* [T40B.1-98](http://storage.lczero.org/files/networks-contrib/T40B.1-98)
+* [T40B.1-94](http://storage.lczero.org/files/networks-contrib/T40B.1-94)
+* [T40B.1-86](http://storage.lczero.org/files/networks-contrib/T40B.1-86)
 
 800 fixed node matches for T40B.1 nets played against parent net 42770 (~best T40):
 ```
@@ -144,12 +144,12 @@ T40B.3 was similar to B.1 except a bigger training batch size. This did not appe
 
 T40B.4 is is similar to B.1 except for a smaller training batch size. Now complete - it is possible there was some overfitting after net 200? [nota bene there was a clerical error in Elo assignments, now fixed]
 
-* [T40B.4-260](http://data.lczero.org/files/networks-contrib/T40B.4-260)  :   +9 (+/-8) Elo to 42770 in 800 node test
-* [T40B.4-240](http://data.lczero.org/files/networks-contrib/T40B.4-240)  :  +13 (+/-8) Elo to 42770 in 800 node test
-* [T40B.4-220](http://data.lczero.org/files/networks-contrib/T40B.4-220)  :  +11 (+/-8) Elo ditto
-* [T40B.4-200](http://data.lczero.org/files/networks-contrib/T40B.4-200)  :  +19 (+/-8) Elo ditto
-* [T40B.4-180](http://data.lczero.org/files/networks-contrib/T40B.4-180)  :  +11 (+/-8) Elo ditto
-* [T40B.4-160](http://data.lczero.org/files/networks-contrib/T40B.4-160)  :  +21 (+/-8) Elo ditto
+* [T40B.4-260](http://storage.lczero.org/files/networks-contrib/T40B.4-260)  :   +9 (+/-8) Elo to 42770 in 800 node test
+* [T40B.4-240](http://storage.lczero.org/files/networks-contrib/T40B.4-240)  :  +13 (+/-8) Elo to 42770 in 800 node test
+* [T40B.4-220](http://storage.lczero.org/files/networks-contrib/T40B.4-220)  :  +11 (+/-8) Elo ditto
+* [T40B.4-200](http://storage.lczero.org/files/networks-contrib/T40B.4-200)  :  +19 (+/-8) Elo ditto
+* [T40B.4-180](http://storage.lczero.org/files/networks-contrib/T40B.4-180)  :  +11 (+/-8) Elo ditto
+* [T40B.4-160](http://storage.lczero.org/files/networks-contrib/T40B.4-160)  :  +21 (+/-8) Elo ditto
 
 ***
 
@@ -167,14 +167,14 @@ last J13 net at LR 0.2: [J13-50](https://mega.nz/#!rAlwxIDJ!jJ3MgmcmWp1o8Ks9A2Fp
 ***
 J13B.2 attempt to improve on J13 using the same method as for T40B.4 (there is a J13B.1 but it wasn't very successful, no nets posted). Test results listed after the nets.
 
-* [J13B.2-220](http://data.lczero.org/files/networks-contrib/J13B.2-220)
-* [J13B.2-200](http://data.lczero.org/files/networks-contrib/J13B.2-200)
-* [J13B.2-188](http://data.lczero.org/files/networks-contrib/J13B.2-188)
-* [J13B.2-178](http://data.lczero.org/files/networks-contrib/J13B.2-178)
-* [J13B.2-168](http://data.lczero.org/files/networks-contrib/J13B.2-168)
-* [J13B.2-158](http://data.lczero.org/files/networks-contrib/J13B.2-158)  
-* [J13B.2-148](http://data.lczero.org/files/networks-contrib/J13B.2-148)
-* [J13B.2-136](http://data.lczero.org/files/networks-contrib/J13B.2-136) 
+* [J13B.2-220](http://storage.lczero.org/files/networks-contrib/J13B.2-220)
+* [J13B.2-200](http://storage.lczero.org/files/networks-contrib/J13B.2-200)
+* [J13B.2-188](http://storage.lczero.org/files/networks-contrib/J13B.2-188)
+* [J13B.2-178](http://storage.lczero.org/files/networks-contrib/J13B.2-178)
+* [J13B.2-168](http://storage.lczero.org/files/networks-contrib/J13B.2-168)
+* [J13B.2-158](http://storage.lczero.org/files/networks-contrib/J13B.2-158)  
+* [J13B.2-148](http://storage.lczero.org/files/networks-contrib/J13B.2-148)
+* [J13B.2-136](http://storage.lczero.org/files/networks-contrib/J13B.2-136) 
 
 3000 fixed node tests against parent net:
 ```
