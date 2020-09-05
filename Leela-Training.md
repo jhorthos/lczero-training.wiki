@@ -34,6 +34,19 @@ testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except
 * [T60B.7-105](https://mega.nz/file/rV8nkBiT#bAoK4eDHhURqDTssTFkev5sdMh1nzImPpWjmnv5WAX4)
 * [T60B.7-90](https://mega.nz/file/KdkXlTQC#_Hn4JVi-yjYQXnyCn5IkpNq5NvAOB4UU3TuuAjpQUCc)
 
+Testing so far against Stockfish, 1k nodes vs. 1.4M nodes, all default except 6-piece TB:
+```
+SF11.5 = stockfish_20061707
+   # PLAYER                :  RATING  ERROR   POINTS  PLAYED   (%)      W      L      D  D(%)  CFS(%)
+   1 lc0.net.T60B.7-105    :    37.5   35.6    105.5     191    55     61     41     89    47      92
+   2 lc0.net.T60B.7-90     :    11.7    5.5   4130.5    8000    52   2255   1994   3751    47      50
+   3 lc0.net.T60B.7-60     :    11.7    5.8   4130.0    8000    52   2219   1959   3822    48      66
+   4 lc0.net.T60B.7-45     :    10.0    5.5   4111.5    8000    51   2236   2013   3751    47      92
+   5 lc0.net.T60B.7-30     :     4.2    5.6   4046.5    8000    51   2167   2074   3759    47      93
+   6 SF11.5                :     0.0   ----  23794.5   48191    49  12439  13041  22711    47      96
+   7 lc0.net.T60B.7-15     :    -5.0    5.5   3944.0    8000    49   2076   2188   3736    47      64
+   8 lc0.net.63990         :    -6.4    5.6   3928.5    8000    49   2027   2170   3803    48     ---  << parent net
+```
 ***
 **J90 and J91 384x30b**: with starting net sv_384x30-t60-3010, J90 is training on T60 games from 2020-03-09 onward, all at lower LR than SV is currently using. The purpose is to test whether extended training at very low LR continues to improve a large network. Currently has no moves left head; MLH will be added when the MLH training games are reached. I will post every 20k steps (4096 batch size) initially. Current LR is 0.0002, which might eventually be reduced to 0.0001 or lower. Training window is 10 million games, possibly growing to 20 million later. [J90 training parameters](https://github.com/jhorthos/lczero-training/wiki/J90.yaml). Fraction correct (fc) is from a 1k node position test on 209k problems, with +/-0.002 expected sampling error (2 sd).
 
