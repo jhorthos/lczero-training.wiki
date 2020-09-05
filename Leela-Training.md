@@ -10,8 +10,9 @@ J92 (q_ratio=0.0, LR 0.0006, has MLH head):
 * [J92-100](https://storage.lczero.org/files/networks-contrib/J92-100)
 * [J92-70](https://mega.nz/file/TZ9BHbgS#5TTVhUggad1P1E4wwd3PZha-k_aSjwizFE63V2CrkFc)
 
-testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except 6-man TB:
+Testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except 6-piece TB:
 ```
+SF11.5 = stockfish_20061707
    # PLAYER             :  RATING  ERROR  PLAYED   (%)      W      L      D  D(%)  CFS(%)
    1 lc0.net.J92-130    :     8.5    5.1    8000    51   1987   1798   4215    53      61
    2 lc0.net.J92-120    :     7.4    5.3    8000    51   1930   1764   4306    54      59
@@ -34,7 +35,7 @@ testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except
 * [T60B.7-105](https://mega.nz/file/rV8nkBiT#bAoK4eDHhURqDTssTFkev5sdMh1nzImPpWjmnv5WAX4)
 * [T60B.7-90](https://mega.nz/file/KdkXlTQC#_Hn4JVi-yjYQXnyCn5IkpNq5NvAOB4UU3TuuAjpQUCc)
 
-Testing so far against Stockfish, 1k nodes vs. 1.4M nodes, all default except 6-piece TB:
+Testing so far (1k nodes) vs Stockfish_20061707 (1.4M nodes), all default except 6-piece TB::
 ```
 SF11.5 = stockfish_20061707
    # PLAYER                :  RATING  ERROR   POINTS  PLAYED   (%)      W      L      D  D(%)  CFS(%)
