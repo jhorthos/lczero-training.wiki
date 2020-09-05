@@ -35,7 +35,7 @@ SF11.5 = stockfish_20061707
 * [T60B.7-105](https://mega.nz/file/rV8nkBiT#bAoK4eDHhURqDTssTFkev5sdMh1nzImPpWjmnv5WAX4)
 * [T60B.7-90](https://mega.nz/file/KdkXlTQC#_Hn4JVi-yjYQXnyCn5IkpNq5NvAOB4UU3TuuAjpQUCc)
 
-Testing so far (1k nodes) vs Stockfish_20061707 (1.4M nodes), all default except 6-piece TB::
+Testing so far (1k nodes) vs Stockfish_20061707 (1.4M nodes), all default except 6-piece TB:
 ```
 SF11.5 = stockfish_20061707
    # PLAYER                :  RATING  ERROR  PLAYED   (%)      W      L      D  D(%)  CFS(%)
