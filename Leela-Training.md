@@ -1,6 +1,5 @@
 # Network Links 
 
-Note: A new run with T60-sized net is added below J92. First T60B.7 net now posted.
 ***
 **J92 384x30b:** starting with net sv_384x30-t60-4300, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. Caught up to new T60 games now so new nets will appear less often. J92-120 is now removed, training will continue from J92-115 and nets will continue to be updated every 15k steps. LR changed to 0.0004 at step 90k.
 
