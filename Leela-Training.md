@@ -30,7 +30,7 @@ SF11.5 = stockfish_20061707
 ```
 ***
 **T60B.7 320x24b:** T60 branch (there were 6 previous test runs, hence the 7). Starting with net 63990, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. Nearly identical to J92 except for the net size. LR changed to 0.0004 at step 90k.
-
+* [T60B.7-120](https://mega.nz/file/3IsVAQAI#w0q_Wzge3guMpQj7s68dXflBgbcykgDaLpy3qtAhHqs)
 * [T60B.7-105](https://mega.nz/file/rV8nkBiT#bAoK4eDHhURqDTssTFkev5sdMh1nzImPpWjmnv5WAX4)
 * [T60B.7-90](https://mega.nz/file/KdkXlTQC#_Hn4JVi-yjYQXnyCn5IkpNq5NvAOB4UU3TuuAjpQUCc)
 
