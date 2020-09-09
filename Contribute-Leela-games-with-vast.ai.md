@@ -20,10 +20,10 @@ Vast.ai setup Guide
 
 for ssh connect, set up same way except when you click the instance "Connect" button you get the command to put in command console and you then can SSH to the machine and have a normal command line.
 
-#######################################
-Startup script (works currently 2020-09-08):
+Startup script (works currently 2020-09-08 - many thanks to borg for help):
 
-```apt-get install -y git ninja-build libprotobuf-dev protobuf-compiler python3-pip
+```
+apt-get install -y git ninja-build libprotobuf-dev protobuf-compiler python3-pip
 
 git clone --recurse-submodules https://github.com/LeelaChessZero/lc0.git
 cd lc0 && git checkout $(git tag --list | grep -v rc | tail -1)
