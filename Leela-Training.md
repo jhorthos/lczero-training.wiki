@@ -1,7 +1,7 @@
 # Network Links 
 
 ***
-**J92 384x30b:** starting with net sv_384x30-t60-4300, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. Caught up to new T60 games now so new nets will appear less often. J92-120 is now removed, training will continue from J92-115 and nets will continue to be updated every 15k steps. LR changed to 0.0004 at step 85k.
+**J92 384x30b:** starting with net sv_384x30-t60-4300, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. Caught up to new T60 games now so new nets will appear less often. J92-120 is now removed, training will continue from J92-115 and nets will continue to be updated every 15k steps. LR 0.0006 from start, changed to 0.0004 at step 85k.
 
 J92 (q_ratio=0.0, has MLH head):
 * [J92-145](https://storage.lczero.org/files/networks-contrib/J92-145) 
