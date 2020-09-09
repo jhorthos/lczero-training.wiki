@@ -4,7 +4,7 @@ Vast.ai setup Guide
 3. Click "Create" on the sidebar
 4. Click "Select Image..."  (or Edit Image) and select "vastai/tensorflow"
 5. Select "Run a jupyter-python notebook" (you can also make an ssh instance if you prefer but you need to figure out a bit more)
-6. In the On-start Script paste the following: see script below (the vast.ai text window is very short for me, but it works - be sure to change -user on the last line to your contribution name)
+6. In the On-start Script paste the following: see script below (the vast.ai text window is very short for me, but it works - be sure to change -user on the last line to your contribution name). you can also choose -run 2 or leave out the run if you wish.
 7. Click "Select"
 8. On the main page on the top click "interruptible" for best value, but your run may be interrupted and you will have to start a new instance.
 9. Find any GPU that fits your budget, things to look for are RTX 2070 or above or V100, PCIE 3.0, and DLPerf above 10 (expected deep learning performance)
@@ -39,4 +39,5 @@ mv ./build/release/lc0 lc0
 
 curl -s -L https://github.com/LeelaChessZero/lczero-client/releases/latest | egrep -o '/LeelaChessZero/lczero-client/releases/download/.*/lc0-training-client-linux' | head -n 1 | wget --base=https://github.com/ -i - -O lc0-training-client-linux && chmod +x lc0-training-client-linux
 
-./lc0-training-client-linux -run 1 -backend-opts="cudnn-fp16(gpu=0)" -user your_id -password anything```
+./lc0-training-client-linux -run 1 -backend-opts="cudnn-fp16(gpu=0)" -user your_id -password anything
+```
