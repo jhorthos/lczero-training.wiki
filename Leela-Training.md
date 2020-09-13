@@ -34,9 +34,10 @@ SF11.5 = stockfish_20061707
 ```
 ***
 **T60B.7 320x24b:** T60 branch (there were 6 previous test runs, hence the 7). Starting with net 63990, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. Nearly identical to J92 except for the net size. LR changed to 0.0004 at step 90k.
-* [T60B.7-120](https://storage.lczero.org/files/networks-contrib/T60B.7-120)
-* [T60B.7-105](https://storage.lczero.org/files/networks-contrib/T60B.7-105)
-* [T60B.7-90](https://storage.lczero.org/files/networks-contrib/T60B.7-90)
+* [T60B.7-135](https://storage.lczero.org/files/networks-contrib/T60B.7-135) 
+* [T60B.7-120](https://storage.lczero.org/files/networks-contrib/T60B.7-120) 
+* [T60B.7-105](https://storage.lczero.org/files/networks-contrib/T60B.7-105) 
+* [T60B.7-90](https://storage.lczero.org/files/networks-contrib/T60B.7-90) 
 
 Testing so far against Stockfish, 1k nodes vs. 1.4M nodes, all default except 6-piece TB:
 ```
