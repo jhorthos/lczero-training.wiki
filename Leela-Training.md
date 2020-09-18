@@ -3,9 +3,11 @@
 ***
 **J92 384x30b:** starting with net sv_384x30-t60-4300, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. Caught up to new T60 games now so new nets will appear less often. J92-120 is now removed, training will continue from J92-115 and nets will continue to be updated every 15k steps. LR 0.0006 from start, changed to 0.0004 at step 85k.  
 
-Changed game increment pattern so new nets at 10k step spacing will appear about every 2 days now.
+Changed game increment/training window up to J92-105 (no effect on sampling rate). Will revert to 4M game window after net 105.
 
 J92 (q_ratio=0.0, has MLH head):
+* [J92-205] expected completion 09-20  
+* [J92-190] expected completion very shortly  
 * [J92-180](https://storage.lczero.org/files/networks-contrib/J92-180) 
 * [J92-170](https://storage.lczero.org/files/networks-contrib/J92-170) 
 * [J92-160](https://storage.lczero.org/files/networks-contrib/J92-160) 
