@@ -7,7 +7,7 @@ Changed game increment/training window up to J92-105 (no effect on sampling rate
 
 J92 (q_ratio=0.0, has MLH head):
 * [J92-205] expected completion 09-20  
-* [J92-190] expected completion very shortly  
+* [J92-190](https://storage.lczero.org/files/networks-contrib/J92-190) 
 * [J92-180](https://storage.lczero.org/files/networks-contrib/J92-180) 
 * [J92-170](https://storage.lczero.org/files/networks-contrib/J92-170) 
 * [J92-160](https://storage.lczero.org/files/networks-contrib/J92-160) 
