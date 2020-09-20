@@ -1,6 +1,6 @@
 coming soon - various ply openings split into categories by Leela Q value
 
-**Method:** Openings in each book come from the Caissabase database of 5.4M human games. All unique PGN move sequences were extracted and counted for a given ply, then filtered to remove less common move sequences resulting in the same final position (FEN). The resulting openings were tested for imbalance with 100 nodes of a large Leela net that appears to be highly accurate (net 65100 for now). All opening books appear in order of human popularity, with most popular first.
+**Method:** Openings in each book come from the Caissabase database of 5.4M human games. All unique PGN move sequences were extracted and counted for a given ply, then filtered to remove less common move sequences resulting in the same final position (FEN). The resulting openings were tested for imbalance with 100 nodes of a large Leela net that appears to be highly accurate in evaluating openings (net 65100 for now). All opening books appear in order of human popularity, with most popular first.
 
 First set of data is raw and in the form of ```FEN; PGN moves; Q```
 Anyone with a little programming experience can turn those into books of your choice. 
