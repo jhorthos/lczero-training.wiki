@@ -21,7 +21,7 @@ Testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except
 ```
 SF11.5 = stockfish_20061707
    # PLAYER             :  RATING  ERROR  PLAYED   (%)      W      L      D  D(%)  CFS(%)
-   1 lc0.net.J92-205    :    16.2    7.4    4007    52   1032    851   2124    53      71
+   1 lc0.net.J92-205    :    16.2    7.4    4007    52   1032    851   2124    53      71  << partial
    2 lc0.net.J92-180    :    13.6    5.2    8000    52   1990   1686   4324    54      72
    3 lc0.net.J92-145    :    11.5    5.2    8000    52   1963   1706   4331    54      72
    4 lc0.net.J92-160    :     9.2    5.3    8000    51   1995   1789   4216    53      58
