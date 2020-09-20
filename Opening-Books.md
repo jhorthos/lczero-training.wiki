@@ -6,9 +6,9 @@ First set of data is raw and in the form of ```FEN; PGN moves; Q```
 Anyone with a little programming experience can turn those into books of your choice. 
 
 **Approximate Q guide:** 
-1. openings with abs(Q) 0.0 to 0.3 are balanced (roughly between -30 and 30 centipawns on the Stockfish scale)
-2. openings with abs(Q) 0.3 to 0.5 are unbalanced
-3. openings with abs(Q) and over 0.5 are very unbalanced
+1. openings with abs(Q) 0.0 to 0.25 are balanced (roughly between -30 and 30 centipawns on the Stockfish scale)
+2. openings with abs(Q) 0.25 to 0.4 are unbalanced
+3. openings with abs(Q) and over 0.4 are very unbalanced
 
 **Raw books:**  
 
