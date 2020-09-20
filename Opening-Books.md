@@ -24,3 +24,4 @@ First set of books are raw, in the form of ```FEN; PGN moves; Q```. Anyone with 
 * [6-ply book Q 0.0 to 0.25](https://storage.lczero.org/files/opening_books/book-ply6-unifen-Q-0.0-0.25.pgn)  [27,772 openings]
 * [6-ply book Q 0.25 to 0.40](https://storage.lczero.org/files/opening_books/book-ply6-unifen-Q-0.25-0.40.pgn) [4,485 openings] 
 * [6-ply book Q > 0.40](https://storage.lczero.org/files/opening_books/book-ply6-unifen-Q-0.40-1.0.pgn)  [3,005 openings]
+* [8-ply book Q 0.0 to 0.25](https://storage.lczero.org/files/opening_books/book-ply8-unifen-Q-0.0-0.25.pgn)  [82,713 openings]
