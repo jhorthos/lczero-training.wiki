@@ -8,7 +8,11 @@ All opening books appear in order of human popularity, with most popular first.
 First set of data is raw and in the form of ```FEN; PGN moves; Q```
 Anyone with a little programming experience can turn those into books of your choice. 
 
-Approximate Q guide: openings with abs(Q) 0.0 to 0.3 are balanced, 0.3 to 0.5 are unbalanced, and over 0.5 are very unbalanced.
+**Approximate Q guide:** 
+1. openings with abs(Q) 0.0 to 0.3 are balanced
+2. openings with abs(Q) 0.3 to 0.5 are unbalanced
+3. openings with abs(Q) and over 0.5 are very unbalanced.
 
 * [4-ply book raw](https://storage.lczero.org/files/opening_books/book-ply4-unifen_Q.txt)  
+
 
