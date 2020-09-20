@@ -14,6 +14,7 @@ First set of books are raw, in the form of ```FEN; PGN moves; Q```. Anyone with 
 
 * [4-ply book raw](https://storage.lczero.org/files/opening_books/book-ply4-unifen_Q.txt) 
 * [6-ply book raw](https://storage.lczero.org/files/opening_books/book-ply6-unifen_Q.txt)  
+* [8-ply book raw](https://storage.lczero.org/files/opening_books/book-ply8-unifen_Q.txt)  
 
 ***
 **Tiered books:** (standard 7 header PGN format with one added header that gives the Q value, which you can ignore if you wish)
