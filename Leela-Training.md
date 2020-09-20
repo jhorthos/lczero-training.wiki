@@ -6,7 +6,7 @@
 Changed game increment/training window up to J92-105 (no effect on sampling rate). Will revert to 4M game window after net 105.
 
 J92 (q_ratio=0.0, has MLH head):
-* [J92-205] will be posted when my #%^&! bandwidth comes back
+* [J92-205](https://storage.lczero.org/files/networks-contrib/J92-205) 
 * [J92-190](https://storage.lczero.org/files/networks-contrib/J92-190) 
 * [J92-180](https://storage.lczero.org/files/networks-contrib/J92-180) 
 * [J92-170](https://storage.lczero.org/files/networks-contrib/J92-170) 
