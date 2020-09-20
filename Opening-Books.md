@@ -1,9 +1,6 @@
 coming soon - various ply openings split into categories by Leela Q value
 
-Openings in each book come from the Caissabase database of 5.4M human games.  
-All unique PGN move sequences were extracted for a given ply, then filtered to remove less common move sequences resulting in the same final position (FEN).
-The resulting openings were tested for imbalance with 100 nodes of a large Leela net that appears to be highly accurate (net 65100 for now).
-All opening books appear in order of human popularity, with most popular first.
+**Method:** Openings in each book come from the Caissabase database of 5.4M human games. All unique PGN move sequences were extracted and counted for a given ply, then filtered to remove less common move sequences resulting in the same final position (FEN). The resulting openings were tested for imbalance with 100 nodes of a large Leela net that appears to be highly accurate (net 65100 for now). All opening books appear in order of human popularity, with most popular first.
 
 First set of data is raw and in the form of ```FEN; PGN moves; Q```
 Anyone with a little programming experience can turn those into books of your choice. 
@@ -14,5 +11,7 @@ Anyone with a little programming experience can turn those into books of your ch
 3. openings with abs(Q) and over 0.5 are very unbalanced
 
 * [4-ply book raw](https://storage.lczero.org/files/opening_books/book-ply4-unifen_Q.txt)  
+
+Tiered books: (coming - these will be in standard 7 header PGN format with one added header that gives the Q value, which you can ignore if you wish)
 
 
