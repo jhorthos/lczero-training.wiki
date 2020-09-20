@@ -10,6 +10,8 @@ Anyone with a little programming experience can turn those into books of your ch
 2. openings with abs(Q) 0.3 to 0.5 are unbalanced
 3. openings with abs(Q) and over 0.5 are very unbalanced
 
+**Raw books:**  
+
 * [4-ply book raw](https://storage.lczero.org/files/opening_books/book-ply4-unifen_Q.txt)  
 
 Tiered books: (coming - these will be in standard 7 header PGN format with one added header that gives the Q value, which you can ignore if you wish)
