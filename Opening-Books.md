@@ -10,5 +10,5 @@ Anyone with a little programming experience can turn those into books of your ch
 
 Approximate Q guide: openings with abs(Q) 0.0 to 0.3 are balanced, 0.3 to 0.5 are unbalanced, and over 0.5 are very unbalanced.
 
-* [4-ply book raw](https://storage.lczero.org/files/openings/book-ply4-unifen_Q.txt)  
+* [4-ply book raw](https://storage.lczero.org/files/networks-contrib/openings/book-ply4-unifen_Q.txt)  
 
