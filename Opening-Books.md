@@ -14,6 +14,7 @@ Anyone with a little programming experience can turn those into books of your ch
 
 * [4-ply book raw](https://storage.lczero.org/files/opening_books/book-ply4-unifen_Q.txt)  
 
+***
 **Tiered books:** (standard 7 header PGN format with one added header that gives the Q value, which you can ignore if you wish)
 
 * [4-ply book Q 0.0 to 0.25](https://storage.lczero.org/files/opening_books/book-ply4-unifen-Q-0.0-0.25.pgn)
