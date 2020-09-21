@@ -17,7 +17,7 @@ First set of books are raw, in the form of ```FEN; PGN moves; Q```. Anyone with 
 * [8-ply book raw](https://storage.lczero.org/files/opening_books/book-ply8-unifen_Q.txt)  
 
 ***
-**Tiered books:** (standard 7 header PGN format with one added header that gives the Q value, which you can ignore if you wish)
+**Tiered books:** (Q ranges are absolute value (black or white advantage), standard 7 header PGN format with one added header that gives the Q value, which you can ignore if you wish)
 
 * [4-ply book Q 0.0 to 0.25](https://storage.lczero.org/files/opening_books/book-ply4-unifen-Q-0.0-0.25.pgn)  [5,432 openings] 
 * [4-ply book Q > 0.25](https://storage.lczero.org/files/opening_books/book-ply4-unifen-Q-0.40-1.0.pgn)  [1,393 openings] 
