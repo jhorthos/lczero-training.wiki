@@ -5,7 +5,7 @@ First set of books are raw, in the form of ```FEN; PGN moves; Q```. Anyone with 
 **Approximate Q guide:** 
 1. openings with abs(Q) 0.0 to 0.25 are balanced (roughly between -30 and 30 centipawns on the Stockfish scale)
 2. openings with abs(Q) 0.25 to 0.4 are unbalanced
-3. openings with abs(Q) and over 0.4 are very unbalanced
+3. openings with abs(Q) and over 0.4 are very unbalanced  
 Main lines of common openings are typically about Q 0.1 to 0.2.
 
 ***
