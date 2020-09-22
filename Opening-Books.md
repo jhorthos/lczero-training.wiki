@@ -16,6 +16,7 @@ Main lines of common openings are typically about Q 0.1 to 0.2.
 * [6-ply book raw](https://storage.lczero.org/files/opening_books/book-ply6-unifen_Q.txt)  
 * [8-ply book raw](https://storage.lczero.org/files/opening_books/book-ply8-unifen_Q.txt)  
 * [10-ply book raw](https://storage.lczero.org/files/opening_books/book-ply10-unifen_Q.txt)
+* [12-ply book raw](https://storage.lczero.org/files/opening_books/book-ply12-unifen_200k_Q.txt)
 
 ***
 **Tiered books:**  
