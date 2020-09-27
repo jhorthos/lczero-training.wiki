@@ -6,6 +6,8 @@
 Changed game increment/training window up to J92-105 (no effect on sampling rate). Will revert to 4M game window after net 105.
 Window size change didn't seem to work well, so I am now calling that a branch (at the risk of confusion - only J92B-205 = old J92-205 is affected). Restarted training after J92-190 with usual 4M window size, and posted after 20k steps (J92-210). Will continue as games come in.
 
+**Comment: no new J92 networks before Sufi deadline**
+
 J92 (q_ratio=0.0, has MLH head):
 * [J92-220](https://storage.lczero.org/files/networks-contrib/J92-220)
 * [J92-210](https://storage.lczero.org/files/networks-contrib/J92-210)
