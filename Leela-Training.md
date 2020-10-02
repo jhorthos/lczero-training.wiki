@@ -77,30 +77,30 @@ Training will continue on J91 (J90 is stopped). There should be a new 20k step n
 
 J90 (q_ratio=0.2):
 * sv_384x30-t60-3010
-* [J90-20](http://data.lczero.org/files/networks-contrib/J90-20)
-* [J90-40](http://data.lczero.org/files/networks-contrib/J90-40)
-* [J90-60](http://data0.lczero.org/files/networks-contrib/J90-60)
+* [J90-20](http://storage.lczero.org/files/networks-contrib/J90-20)
+* [J90-40](http://storage.lczero.org/files/networks-contrib/J90-40)
+* [J90-60](http://storage.lczero.org/files/networks-contrib/J90-60)
 * [J90-78](http://storage.lczero.org/files/networks-contrib/J90-78)
 
 J91 (q_ratio=0.0):
-* [J91-20](http://data.lczero.org/files/networks-contrib/J91-20)
-* [J91-40](http://data.lczero.org/files/networks-contrib/J91-40)
-* [J91-60](http://data.lczero.org/files/networks-contrib/J91-60)
-* [J91-80](http://data.lczero.org/files/networks-contrib/J91-80)
-* [J91-100](http://data.lczero.org/files/networks-contrib/J91-100)
-* [J91-150](http://data.lczero.org/files/networks-contrib/J91-150)
+* [J91-20](http://storage.lczero.org/files/networks-contrib/J91-20)
+* [J91-40](http://storage.lczero.org/files/networks-contrib/J91-40)
+* [J91-60](http://storage.lczero.org/files/networks-contrib/J91-60)
+* [J91-80](http://storage.lczero.org/files/networks-contrib/J91-80)
+* [J91-100](http://storage.lczero.org/files/networks-contrib/J91-100)
+* [J91-150](http://storage.lczero.org/files/networks-contrib/J91-150)
 ***
 
 
 
 
 **192x16b**: extension of J20 training (which was trained on T40 games), trained on T60 games.
-* [J64-120](http://data.lczero.org/files/networks-contrib/J64-120)
-* [J64-130](http://data.lczero.org/files/networks-contrib/J64-130)
-* [J64-140](http://data.lczero.org/files/networks-contrib/J64-140)
-* [J64-150](http://data.lczero.org/files/networks-contrib/J64-150)
-* [J64-180](http://data.lczero.org/files/networks-contrib/J64-180)
-* [J64-210](http://data.lczero.org/files/networks-contrib/J64-210)
+* [J64-120](http://storage.lczero.org/files/networks-contrib/J64-120)
+* [J64-130](http://storage.lczero.org/files/networks-contrib/J64-130)
+* [J64-140](http://storage.lczero.org/files/networks-contrib/J64-140)
+* [J64-150](http://storage.lczero.org/files/networks-contrib/J64-150)
+* [J64-180](http://storage.lczero.org/files/networks-contrib/J64-180)
+* [J64-210](http://storage.lczero.org/files/networks-contrib/J64-210)
 
 800 node match testing (J20-400 parent net):
 ```
@@ -115,9 +115,11 @@ J91 (q_ratio=0.0):
 
 ***
 **256x20b:** J48 is a follow-along training using T60 games as they progress. It is currently on LR 0.015 and is nearly up to date with T60 games. More nets will appear as T60 progresses. 
-* [J48-160](http://data.lczero.org/files/networks-contrib/J48-160)
-* [J48-110](http://data.lczero.org/files/networks-contrib/J48-110)  :  from the end of LR 0.15
+* [J48-160](http://storage.lczero.org/files/networks-contrib/J48-160)
+* [J48-110](http://storage.lczero.org/files/networks-contrib/J48-110)  :  from the end of LR 0.15
 ***
+
+
 **320x24b:** J13B.3 is from cyclical LR training on a megawindow of lowest LR T40 games. The cycle is 20k training steps long and has a high LR of 0.0005 and a low of 0.00002, with exponential decay from high to low point. The peak LR decays slightly each cycle. Starting at step 40k nets will be posted at each LR low point (one every 20k steps).
 COMPLETED
 * [J13B.3-200](http://storage.lczero.org/files/networks-contrib/J13B.3-200)
@@ -191,13 +193,13 @@ T40B.4 is is similar to B.1 except for a smaller training batch size. Now comple
 ***
 
 **192x16b:** 192 filters, 16 blocks, SE (ratio 6), WDL value head, conv policy head, trained on T40 games
-* [J20-460](http://data.lczero.org/files/networks-contrib/J20-460)  - training complete
-* [J20-450](http://data.lczero.org/files/networks-contrib/J20-450)
-* [J20-440](http://data.lczero.org/files/networks-contrib/J20-440)
-* [J20-400](http://data.lczero.org/files/networks-contrib/J20-400)
+* [J20-460](http://storage.lczero.org/files/networks-contrib/J20-460)  - training complete
+* [J20-450](http://storage.lczero.org/files/networks-contrib/J20-450)
+* [J20-440](http://storage.lczero.org/files/networks-contrib/J20-440)
+* [J20-400](http://storage.lczero.org/files/networks-contrib/J20-400)
 ***
 **320x24b:** 320 filters, 24 blocks, SE (ratio 10), WDL head head, conv policy head, trained on T40 games, training complete. Also known as the 'Terminator' series. Removed rarely used nets - available by request. 410 is likely the best. 
-* [J13-410](http://data.lczero.org/files/networks-contrib/J13-410)
+* [J13-410](http://storage.lczero.org/files/networks-contrib/J13-410)
 * [J13-370](https://mega.nz/#!6ANVUITD!KSQrs7yE9s3TuE55k6E3RInZ6rEXwBgn_U38NtIH-KE)
 
 last J13 net at LR 0.2: [J13-50](https://mega.nz/#!rAlwxIDJ!jJ3MgmcmWp1o8Ks9A2FpYJZ-tPwmeZX-k81Xn-aG69Q)
