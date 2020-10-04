@@ -10,6 +10,7 @@ Standard matches shown below will be only once every 20k steps now (240 next). G
 J92-240 training started, will post late 10-03.
 
 J92 (q_ratio=0.0, has MLH head):
+* [J92-240](https://storage.lczero.org/files/networks-contrib/J92-240)
 * [J92-230](https://storage.lczero.org/files/networks-contrib/J92-230)
 * [J92-220](https://storage.lczero.org/files/networks-contrib/J92-220)
 * [J92-210](https://storage.lczero.org/files/networks-contrib/J92-210)
