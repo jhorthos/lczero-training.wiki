@@ -26,6 +26,7 @@ J92 (q_ratio=0.0, has MLH head):
 * [J92-70](https://storage.lczero.org/files/networks-contrib/J92-70)
 
 Testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except 6-piece TB:
+(note - I suspect the J92-190 result is a statistical fluke)
 ```
 SF11.5 = stockfish_20061707
    # PLAYER              :  RATING  ERROR  PLAYED   (%)      W      L      D  D(%)  CFS(%)
