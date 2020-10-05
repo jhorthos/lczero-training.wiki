@@ -1,4 +1,5 @@
-Using a book with no temp and noise, but otherwise similar to the client self-Elo matches. Full cutechess-cli command below.
+Using a book with no temp and noise, but otherwise similar to the client self-Elo matches. Full cutechess-cli command below.  
+Matches are all currently anchored by net 65280.
  
 ```
    # PLAYER           :  RATING  ERROR  POINTS  PLAYED   (%)     W     L      D  D(%)  CFS(%)
