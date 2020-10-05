@@ -1,5 +1,5 @@
 Using a book with no temp and noise, but otherwise similar to the client self-Elo matches. Full cutechess-cli command below.  
-Matches are all currently anchored by net 65280.
+Matches are all currently anchored by net 65280, with its Elo set at the client self-Elo value.
  
 ```
    # PLAYER           :  RATING  ERROR  POINTS  PLAYED   (%)     W     L      D  D(%)  CFS(%)
