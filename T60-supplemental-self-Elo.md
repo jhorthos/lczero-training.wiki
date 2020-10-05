@@ -1,6 +1,14 @@
 Using a book with no temp and noise, but otherwise similar to the client self-Elo matches. Full cutechess-cli command below.
  
- 
+```
+   # PLAYER           :  RATING  ERROR  POINTS  PLAYED   (%)     W     L      D  D(%)  CFS(%)
+   1 lc0.net.65230    :    2992      5  3034.0    6000    51   962   894   4144    69      60
+   2 lc0.net.65330    :    2990     12   596.5    1185    50   205   197    783    66      66
+   3 lc0.net.65280    :    2988   ----  9883.5   19741    50  3185  3159  13397    68      79
+   4 lc0.net.65180    :    2986      5  2982.5    6000    50   968  1003   4029    67      55
+   5 lc0.net.65000    :    2985     16   275.5     556    50    88    93    375    67      52
+   6 lc0.net.65100    :    2984      5  2969.0    6000    49   936   998   4066    68     ---
+```
 .  
 .   
 ```
