@@ -2,6 +2,7 @@ Using a book with no temp and noise, but otherwise similar to the client self-El
 Matches are all currently anchored by net 65280, with its Elo set at the client self-Elo value.  
 **65370 or 80 next** (currently adding one net from pre-LR drop)    
 At this point it looks as if client match self-Elo has an exaggerated drop in recent values, though possibly within error.  
+On the other hand position-test has dropped some too.  
 
  
 ```
