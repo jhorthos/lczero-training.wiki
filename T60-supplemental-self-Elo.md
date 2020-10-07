@@ -1,6 +1,6 @@
 Using a book with no temp and noise, but otherwise similar to the client self-Elo matches. Full cutechess-cli command below.  
 Matches are all currently anchored by net 65280, with its Elo set at the client self-Elo value.  
-So far not much different from main self-Elo. As data accumulates I will add a graph comparing them.  
+At this point it looks as if client match self-Elo has an exaggerated drop in recent values.  
 
  
 ```
