@@ -12,7 +12,8 @@ So far not much different from main self-Elo. As data accumulates I will add a g
    3 lc0.net.65280    :    2988   ----  15017.0   30000    50  4822  4788  20390    68      79
    2 lc0.net.65330    :    2991      5   3026.5    6000    50   972   919   4109    68      90
 ```
-. 
+  
+Green is standard self-Elo, blue is data from above: 
 ![image](https://user-images.githubusercontent.com/44555796/95369943-f0016900-088c-11eb-921b-cbf27dc9020d.png) 
 .   
 ```
