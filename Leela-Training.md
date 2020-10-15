@@ -7,7 +7,7 @@ See second entry below for new Leela endgame networks (Lender).
 Changed game increment/training window up to J92-105 (no effect on sampling rate). Will revert to 4M game window after net 105.
 Window size change didn't seem to work well, so I am now calling that a branch (at the risk of confusion - only J92B-205 = old J92-205 is affected). Restarted training after J92-190 with usual 4M window size, and posted after 20k steps (J92-210). Will continue as games come in.
 
-Standard matches shown below will be only once every 20k steps now (240 next). Gains are very slow at this point.
+Standard matches shown below will be only once every 20k or 30k steps now. Gains are very slow at this point.
 Starting with J92-260 the LR is dropped to 0.00015
 
 J92 (q_ratio=0.0, has MLH head):
@@ -30,7 +30,6 @@ J92 (q_ratio=0.0, has MLH head):
 * [J92-70](https://storage.lczero.org/files/networks-contrib/J92-70)
 
 Testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except 6-piece TB:
-(note - I suspect the J92-190 result is a statistical fluke)
 ```
    # PLAYER              :  RATING  ERROR  PLAYED   (%)      W      L      D  D(%)  CFS(%)
    1 lc0.net.J92-270     :    20.4    5.1    8000    53   2132   1678   4190    52      59
@@ -58,7 +57,7 @@ Testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except
   23 lc0.net.SV4619      :   -14.6    5.2    8000    48   1710   2035   4255    53     ---
 ```
 ***
-**LJ1 192x20b**: posting soon, so far trained on late T60 training positions with 18 or fewer pieces left.
+**LJ1 192x20b**: posting soon, so far trained on late T60 training positions with 18 or fewer pieces left. "Opening" books appropriate for testing will soon be posted at .
 
 ***
 **T60B.7 320x24b:** T60 branch (there were 6 previous test runs, hence the 7). Starting with net 63990, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. Nearly identical to J92 except for the net size. LR changed to 0.0004 at step 90k.
