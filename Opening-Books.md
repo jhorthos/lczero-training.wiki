@@ -31,3 +31,6 @@ Q ranges are absolute value (black or white advantage), standard 7 header PGN fo
 * [8-ply book Q 0.0 to 0.25](https://storage.lczero.org/files/opening_books/book-ply8-unifen-Q-0.0-0.25.pgn)  [82,713 openings]
 * [8-ply book Q 0.25 to 0.40](https://storage.lczero.org/files/opening_books/book-ply8-unifen-Q-0.25-0.40.pgn)  [14,852 openings]
 * [8-ply book Q > 0.40](https://storage.lczero.org/files/opening_books/book-ply8-unifen-Q-0.40-1.0.pgn)  [10,184 openings]
+***
+**Tiered endgame books:**
+* [16 piece Q < 0.6](https://storage.lczero.org/files/opening_books/endgame-16-piece-book_Q-0.0-0.6.pgn.gz)
