@@ -62,7 +62,7 @@ Testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except
 Trained on T60 positions after MLH added, with aggressive LR drops, already pretty good:
 * [LJ1-50](https://storage.lczero.org/files/networks-contrib/LJ1-50)  
   
-Test at very short time control against best T40 net:
+Test at very short time control against best T40 net, with a book of 16-pieces left "openings":
 ```   # PLAYER            :  RATING  ERROR  POINTS  PLAYED   (%)     W    L     D  D(%)  CFS(%)
    1 lc0.net.42850     :     0.0   ----  2537.0    4000    63  1335  261  2404    60     100
    2 lc0.net.LJ1-50    :   -78.6    9.0   779.5    2000    39   149  590  1261    63     100
