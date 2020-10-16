@@ -59,6 +59,9 @@ Testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except
 ***
 **LJ1 192x20b**: posting soon, so far trained on late T60 training positions with 18 or fewer pieces left. "Opening" books appropriate for testing at jhorthos [Opening Books Wiki](https://github.com/jhorthos/lczero-training/wiki/Opening-Books) (16 piece book).
 
+Trained on T60 positions after MLH added, with aggressive LR drops, already pretty good:
+* [LJ1-50](https://storage.lczero.org/files/networks-contrib/LJ1-50)  
+  
 ***
 **T60B.7 320x24b:** T60 branch (there were 6 previous test runs, hence the 7). Starting with net 63990, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. Nearly identical to J92 except for the net size. LR changed to 0.0004 at step 90k.
 * [T60B.7-135](https://storage.lczero.org/files/networks-contrib/T60B.7-135) 
