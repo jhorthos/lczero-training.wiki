@@ -62,6 +62,12 @@ Testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except
 Trained on T60 positions after MLH added, with aggressive LR drops, already pretty good:
 * [LJ1-50](https://storage.lczero.org/files/networks-contrib/LJ1-50)  
   
+Test at very short time control against best T40 net:
+```   # PLAYER            :  RATING  ERROR  POINTS  PLAYED   (%)     W    L     D  D(%)  CFS(%)
+   1 lc0.net.42850     :     0.0   ----  2537.0    4000    63  1335  261  2404    60     100
+   2 lc0.net.LJ1-50    :   -78.6    9.0   779.5    2000    39   149  590  1261    63     100
+   3 lc0.net.LJ1-40    :  -114.9   10.1   683.5    2000    34   112  745  1143    57     ---
+```
 ***
 **T60B.7 320x24b:** T60 branch (there were 6 previous test runs, hence the 7). Starting with net 63990, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. Nearly identical to J92 except for the net size. LR changed to 0.0004 at step 90k.
 * [T60B.7-135](https://storage.lczero.org/files/networks-contrib/T60B.7-135) 
