@@ -19,8 +19,8 @@ FEN; PGN moves; Q
 * [10-ply book raw](https://storage.lczero.org/files/opening_books/book-ply10-unifen_Q.txt)
 * [12-ply book raw](https://storage.lczero.org/files/opening_books/book-ply12-unifen_200k_Q.txt)  [truncated to 200k most common openings]  
   
-* [14 pieces left raw](https://storage.lczero.org/files/endbook-14-piece-unifen_Q.7z)
-* [16 pieces left raw](https://storage.lczero.org/files/endbook-16-piece-unifen_Q.7z)
+* [14 pieces left raw](https://storage.lczero.org/files/opening_books/endbook-14-piece-unifen_Q.7z)
+* [16 pieces left raw](https://storage.lczero.org/files/opening_books/endbook-16-piece-unifen_Q.7z)
 ***
 **Tiered books:**  
 Q ranges are absolute value (black or white advantage), standard 7 header PGN format with one added header that gives the Q value, which you can ignore if you wish.
