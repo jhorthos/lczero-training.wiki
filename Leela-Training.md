@@ -1,6 +1,6 @@
 # Network Links 
 ***
-See second entry below for **new Leela endgame networks (Lender)**.
+See second entry below for **new Leela endgame networks (Lender)**. Now training in parallel 256x20b and 320x24b but early days.
 ***
 **J92 384x30b:** starting with net sv_384x30-t60-4300, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. LR 0.0006 from start, changed to 0.0004 at step 85k.  
 
