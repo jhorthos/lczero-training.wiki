@@ -58,8 +58,11 @@ Testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except
   23 lc0.net.SV4619      :   -14.6    5.2    8000    48   1710   2035   4255    53     ---
 ```
 ***
-**LJ2 320x30b**: training from scratch on late T60 games with 20 or fewer pieces. Very early - don't expect this net to be any good but here it is. Only at LR 0.1 now.
-* [LJ2-30](https://storage.lczero.org/files/networks-contrib/LJ2-30)  
+**LJ2 320x30b**: training from scratch on late T60 games with 20 or fewer pieces. Very early - don't expect this net to be any good but here it is. Only at LR 0.1 now. More coming soon.
+* [LJ2-30](https://storage.lczero.org/files/networks-contrib/LJ2-30) 
+***
+**LJ3 256x20b**: training from scratch on late T60 games with 20 or fewer pieces. Early - don't expect this net to be that good but here it is. Only at LR 0.05 now. More coming soon.
+* [LJ3-50](https://storage.lczero.org/files/networks-contrib/LJ3-50)
 ***
 **LJ1 192x20b**: was being trained on late T60 training positions with 18 or fewer pieces left. "Opening" books appropriate for testing at jhorthos [Opening Books Wiki](https://github.com/jhorthos/lczero-training/wiki/Opening-Books) (16 piece book).  
 Hmm, **I had not realized that dkappe already trained an Ender net of (nearly) this size**. I have switched to training a 256x20b and a 320x24b in parallel, which will probably be more useful for big hardware. Nets will post eventually...
