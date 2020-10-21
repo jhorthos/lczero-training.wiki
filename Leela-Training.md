@@ -58,8 +58,9 @@ Testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except
   23 lc0.net.SV4619      :   -14.6    5.2    8000    48   1710   2035   4255    53     ---
 ```
 ***
-**LJ2 320x30b**: training from scratch on late T60 games with 20 or fewer pieces. Very early - don't expect this net to be any good but here it is. Only at LR 0.1 now. More coming soon.
+**LJ2 320x30b**: training from scratch on late T60 games with 20 or fewer pieces. Only at LR 0.02 now.
 * [LJ2-30](https://storage.lczero.org/files/networks-contrib/LJ2-30) 
+* [LJ2-60](https://storage.lczero.org/files/networks-contrib/LJ2-60) 
 ***
 **LJ3 256x20b**: training from scratch on late T60 games with 20 or fewer pieces. LJ3-70 is getting close to T40 skill in endgame. Only at LR 0.02 now.
 * [LJ3-50](https://storage.lczero.org/files/networks-contrib/LJ3-50)
