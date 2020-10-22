@@ -61,6 +61,7 @@ Testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except
 **LJ2 320x30b**: training from scratch on late T60 games with 20 or fewer pieces. Only at LR 0.02 now.
 * [LJ2-30](https://storage.lczero.org/files/networks-contrib/LJ2-30) 
 * [LJ2-60](https://storage.lczero.org/files/networks-contrib/LJ2-60) 
+* [LJ2-80](https://storage.lczero.org/files/networks-contrib/LJ2-80)  
 ***
 **LJ3 256x20b**: training from scratch on late T60 games with 20 or fewer pieces. LJ3-70 is getting close to T40 skill in endgame. Only at LR 0.02 now.
 * [LJ3-50](https://storage.lczero.org/files/networks-contrib/LJ3-50)
