@@ -31,7 +31,8 @@ J92 (q_ratio=0.0, has MLH head):
 * [J92-100](https://storage.lczero.org/files/networks-contrib/J92-100)
 * [J92-70](https://storage.lczero.org/files/networks-contrib/J92-70)
 
-Testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except 6-piece TB:
+Testing so far (1k nodes) vs Stockfish_20061707 (2.2M nodes), all default except 6-piece TB.  
+Next test J92-300.
 ```
    # PLAYER              :  RATING  ERROR  PLAYED   (%)      W      L      D  D(%)  CFS(%)
    1 lc0.net.J92-270     :    20.4    5.1    8000    53   2132   1678   4190    52      59
