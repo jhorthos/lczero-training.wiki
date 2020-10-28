@@ -12,7 +12,7 @@ Starting with J92-260 the LR is dropped to 0.00015
 
 J92 (q_ratio=0.0, has MLH head):
 * [J92-300](https://storage.lczero.org/files/networks-contrib/J92-300)   
-* [J92-290](https://storage.lczero.org/files/networks-contrib/J92-290   
+* [J92-290](https://storage.lczero.org/files/networks-contrib/J92-290)   
 * [J92-280](https://storage.lczero.org/files/networks-contrib/J92-280)
 * [J92-270](https://storage.lczero.org/files/networks-contrib/J92-270)
 * [J92-260](https://storage.lczero.org/files/networks-contrib/J92-260)
