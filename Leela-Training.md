@@ -10,7 +10,6 @@ Window size change didn't seem to work well, so I am now calling that a branch (
 Standard matches shown below will be only once every 20k or 30k steps now. Gains are very slow at this point.
 Starting with J92-260 the LR is dropped to 0.00015
 
-J92:
 * [J92-310](https://storage.lczero.org/files/networks-contrib/J92-310)   
 * [J92-300](https://storage.lczero.org/files/networks-contrib/J92-300)   
 * [J92-290](https://storage.lczero.org/files/networks-contrib/J92-290)   
