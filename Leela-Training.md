@@ -2,7 +2,7 @@
 ***
 See second entry below for **new Leela endgame networks (Lender)**. Now training in parallel 256x20b and 320x24b but early days. There is also an Lc0 build that can use two nets and switch at N pieces, thanks to Hans Ekbrand (PR1452).
 ***
-**J92 384x30b:** starting with net sv_384x30-t60-4300, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. LR 0.0006 from start, changed to 0.0004 at step 85k.  
+**J92 384x30b:** starting with net sv_384x30-t60-4300, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. LR 0.0006 from start, changed to 0.0004 at step 85k. Q-ratio 0.0, has MLH head. 
 
 Changed game increment/training window up to J92-105 (no effect on sampling rate). Will revert to 4M game window after net 105.
 Window size change didn't seem to work well, so I am now calling that a branch (at the risk of confusion - only J92B-205 = old J92-205 is affected). Restarted training after J92-190 with usual 4M window size, and posted after 20k steps (J92-210). Will continue as games come in.
@@ -10,7 +10,8 @@ Window size change didn't seem to work well, so I am now calling that a branch (
 Standard matches shown below will be only once every 20k or 30k steps now. Gains are very slow at this point.
 Starting with J92-260 the LR is dropped to 0.00015
 
-J92 (q_ratio=0.0, has MLH head):
+J92:
+* [J92-310](https://storage.lczero.org/files/networks-contrib/J92-310)   
 * [J92-300](https://storage.lczero.org/files/networks-contrib/J92-300)   
 * [J92-290](https://storage.lczero.org/files/networks-contrib/J92-290)   
 * [J92-280](https://storage.lczero.org/files/networks-contrib/J92-280)
