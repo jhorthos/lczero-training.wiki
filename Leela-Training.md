@@ -64,9 +64,8 @@ Next test J92-300.
   24 lc0.net.SV4619      :   -14.6    5.3    8000    48   1710   2035    4255    53     ---
 ```
 ***
-**Further training on LJ2 and LJ3 will include some value repair games mixed with ongoing T60 games.**  
-Note: after LJ2-130 Lender net, training uses Value Repair games that use Stockfish12 to ascertain dubious Leela evaluations, so the nets are not zero.  
 **LJ2 320x30b**: training from scratch on late T60 training positions with 20 or fewer pieces.
+Note: after LJ2-130 Lender net, training uses Value Repair games that use Stockfish12 to ascertain dubious Leela evaluations, so the nets are not zero. 
 * [LJ2-130](https://storage.lczero.org/files/networks-contrib/LJ2-130)
 * [LJ2-80](https://storage.lczero.org/files/networks-contrib/LJ2-80) 
 * [LJ2-60](https://storage.lczero.org/files/networks-contrib/LJ2-60)  
