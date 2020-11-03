@@ -1,6 +1,6 @@
 # Network Links 
 ***
-See second entry below for **new Leela endgame networks (Lender)**. Now training in parallel 256x20b and 320x24b but early days. There is also an Lc0 build that can use two nets and switch at N pieces, thanks to Hans Ekbrand (PR1452).
+See second entry below for **new Leela endgame networks (Lender)**. Now training in parallel 256x20b and 320x24b but early days. There is also an Lc0 build that can use two nets and switch at N pieces, thanks to Hans Ekbrand (PR1452). WARNING: after LJ2-130 and LJ3-140, Lender net training uses Value Repair games that use Stockfish12 to ascertain dubious no-search evaluations, so those nets are definitely not zero.
 ***
 **J92 384x30b:** starting with net sv_384x30-t60-4300, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. LR 0.0006 from start, changed to 0.0004 at step 85k. Q-ratio 0.0, has MLH head. 
 
@@ -71,6 +71,7 @@ Next test J92-300.
 * [LJ2-60](https://storage.lczero.org/files/networks-contrib/LJ2-60)  
 ***
 **LJ3 256x20b**: training from scratch on late T60 training positions with 20 or fewer pieces.
+* [LJ3-160](https://storage.lczero.org/files/networks-contrib/LJ3-160)  
 * [LJ3-140](https://storage.lczero.org/files/networks-contrib/LJ3-140) 
 * [LJ3-70](https://storage.lczero.org/files/networks-contrib/LJ3-70)  
 * [LJ3-50](https://storage.lczero.org/files/networks-contrib/LJ3-50)
