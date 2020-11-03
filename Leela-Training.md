@@ -71,7 +71,7 @@ Next test J92-300.
 * [LJ2-60](https://storage.lczero.org/files/networks-contrib/LJ2-60)  
 ***
 **LJ3 256x20b**: training from scratch on late T60 training positions with 20 or fewer pieces.
-* [LJ3-160](https://storage.lczero.org/files/networks-contrib/LJ3-160)  
+* [LJ3-160](https://storage.lczero.org/files/networks-contrib/LJ3-160)  Probably surpassed best T40 in endgame Elo
 * [LJ3-140](https://storage.lczero.org/files/networks-contrib/LJ3-140) 
 * [LJ3-70](https://storage.lczero.org/files/networks-contrib/LJ3-70)  
 * [LJ3-50](https://storage.lczero.org/files/networks-contrib/LJ3-50)
