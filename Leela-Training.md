@@ -66,6 +66,7 @@ Next test J92-300.
 ***
 **LJ2 320x24b**: training from scratch on late T60 training positions with 20 or fewer pieces.  
 Note: after LJ2-130 Lender net, training uses Value Repair games that use Stockfish12 to ascertain dubious Leela evaluations, so the nets are not zero.
+* [LJ2-160](https://storage.lczero.org/files/networks-contrib/LJ2-160)   
 * [LJ2-140](https://storage.lczero.org/files/networks-contrib/LJ2-140)   &nbsp;&nbsp;Getting close to T60 in endgame Elo
 * [LJ2-130](https://storage.lczero.org/files/networks-contrib/LJ2-130)
 * [LJ2-80](https://storage.lczero.org/files/networks-contrib/LJ2-80) 
