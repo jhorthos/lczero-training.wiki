@@ -12,7 +12,7 @@ Starting with J92-260 the LR is dropped to 0.00015.
   
 **NOTE - STARTING WITH J92-240 training will include a small percentage of value repair games**, which use SF12 (1M nodes) to identify poor positional J92 evaluations (no search). This is clearly non-zero, so if community sentiment is to continue zero-only nets in competition, J92-330 is the last one from this series.
 
-* [J92-330](https://storage.lczero.org/files/networks-contrib/J92-330)  last zero-only net
+* [J92-330](https://storage.lczero.org/files/networks-contrib/J92-330)  &nbsp;&nbsp; last zero-only net
 * [J92-320](https://storage.lczero.org/files/networks-contrib/J92-320) 
 * [J92-310](https://storage.lczero.org/files/networks-contrib/J92-310)   
 * [J92-300](https://storage.lczero.org/files/networks-contrib/J92-300)   
