@@ -9,7 +9,7 @@ Window size change didn't seem to work well, so I am now calling that a branch (
 
 Standard matches shown below will be only once every 20k or 30k steps now. Gains are very slow at this point.  
 Starting with J92-260 the LR is dropped to 0.00015.  
-I am considering adding value repair games (generated myself) to J92 training for the 330 net.
+I may start adding value repair games at some point.
 * [J92-330](https://storage.lczero.org/files/networks-contrib/J92-330)
 * [J92-320](https://storage.lczero.org/files/networks-contrib/J92-320) 
 * [J92-310](https://storage.lczero.org/files/networks-contrib/J92-310)   
