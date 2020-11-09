@@ -10,7 +10,7 @@ Window size change didn't seem to work well, so I am now calling that a branch (
 Standard matches shown below will be only once every 20k or 30k steps now. Gains are very slow at this point.  
 Starting with J92-260 the LR is dropped to 0.00015.  
   
-**NOTE - STARTING WITH J92-340, training will include a small percentage of value repair games**, which use SF12 (1M nodes) to identify poor positional J92 evaluations (no search). This is clearly non-zero, so if community sentiment is to continue zero-only nets in competition, J92-330 is effectively the last one from this series.
+NOTE - STARTING WITH J92-340, training will include a small percentage of value repair games, which use SF12 (1M nodes) to identify poor positional J92 evaluations (no search). This is clearly non-zero, so if community sentiment is to continue zero-only nets in competition, J92-330 is effectively the last one from this series. **Decided to make the Value Repair a new training series J94 - coming soon.**
 
 * [J92-330](https://storage.lczero.org/files/networks-contrib/J92-330)  &nbsp;&nbsp; last zero-only net
 * [J92-320](https://storage.lczero.org/files/networks-contrib/J92-320) 
