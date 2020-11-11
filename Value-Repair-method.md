@@ -11,8 +11,8 @@ Because I have a large excess of under-utilized CPU, I am currently using SF12de
 
 ```
 # logistic function adjusted to range [-1, +1]
-def logistic(x, alpha):
-	return 2/(1+math.exp(-x/alpha))-1
+def logistic(cp, alpha):
+	return 2/(1+math.exp(-cp/alpha))-1
 ```
 (alpha adjusted to minimize Leela and SF evaluation difference)
 
