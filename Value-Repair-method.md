@@ -5,5 +5,6 @@ To find such positions, I extract random positions from human games (lichess, Ca
 The value repair training itself simply plays out a game from the value repair candidate position, using the book option for Leela self-play. Currently the training parameters are identical to T60 main run except temperature is 0 so as to make the game outcome (Z) be as accurate as possible.
 
 Value repair self-play games are mixed with normal training games for network training. Currently I am using about 10% value repair games, though this can probably be increased.
-**
+
+***
 Because I have a large excess of CPU, I am currently using SF12dev for evaluation. The centipawn score is converted to a Q-like value using a logistic function with output in the range [-1.0, 1.0]. Positions where Leela no-search evaluation differs from the Q-like value by 0.5 or more are candidates for value repair training.
