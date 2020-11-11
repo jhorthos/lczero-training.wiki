@@ -7,7 +7,7 @@ The value repair training itself simply plays out a game starting from the value
 Value repair self-play games are mixed with normal training games for network training. Currently I am using about 10% value repair games, though this can probably be increased.
 
 ***
-Because I have a large excess of under-utilized CPU, I am currently using SF12dev for evaluation. The centipawn score is converted to a Q-like value using a logistic function with output in the range [-1.0, 1.0]. Positions where Leela no-search evaluation differs from the Q-like value by 0.5 or more are candidates for value repair training. Currently about 2-3% of positions meet these criteria.
+Because I have a large excess of under-utilized CPU, I am currently using SF12dev for evaluation. The centipawn score is converted to a Q-like value using a logistic function with output in the range [-1.0, 1.0]. Positions where Leela no-search evaluation (Q) differs from the Q-like value by 0.5 or more are candidates for value repair training. Currently about 2-3% of positions meet these criteria.
 
 ```
 # logistic function adjusted to range [-1, +1]
