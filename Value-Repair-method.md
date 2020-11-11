@@ -1,4 +1,4 @@
-Even with advanced large nets such as T60 and J92 nets, some small fraction of positional evaluations are inaccurate. This may contribute to misguided search in normal play.
+Even with advanced large nets such as T60 and J92 nets, some small fraction of positional evaluations are badly inaccurate. This may contribute to misguided search in normal play.
 
 To find such positions, I extract random positions from human games (lichess, Caissabase, ICCF) or from Leela training pgns. Each position is evaluated by Leela (1-node, no search) and by either SF12 (currently 1M nodes) or Leela (1k nodes). When the no search evaluation disagrees with the evaluation after search, the position is a candidate for value repair training.
 
