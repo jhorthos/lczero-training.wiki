@@ -15,3 +15,7 @@ def logistic(x, alpha):
 	return 2/(1+math.exp(-x/alpha))-1
 ```
 (alpha adjusted to minimize Leela and SF evaluation difference)
+
+***
+
+Thanks to dkappe for suggestions and help.
