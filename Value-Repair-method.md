@@ -20,5 +20,6 @@ def logistic(cp, alpha):
 
 If this method were incorporated into main training, it would cleaner and closer to zero if Leela search were used rather than SF. I think the effects would be very similar.
 ***
-
+![Q graph](https://user-images.githubusercontent.com/44555796/98852241-3dcd3c00-240c-11eb-8a72-121f34842126.png)
+***
 Thanks to dkappe for suggestions and help.
