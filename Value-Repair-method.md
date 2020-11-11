@@ -8,3 +8,10 @@ Value repair self-play games are mixed with normal training games for network tr
 
 ***
 Because I have a large excess of under-utilized CPU, I am currently using SF12dev for evaluation. The centipawn score is converted to a Q-like value using a logistic function with output in the range [-1.0, 1.0]. Positions where Leela no-search evaluation differs from the Q-like value by 0.5 or more are candidates for value repair training.
+
+```
+# logistic function adjusted to range [-1, +1]
+def logistic(x, alpha):
+	return 2/(1+math.exp(-x/alpha))-1
+```
+alpha was adjusted to minimize Leela and SF evaluations. 
