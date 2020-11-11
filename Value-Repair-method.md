@@ -16,7 +16,7 @@ def logistic(x, alpha):
 ```
 (alpha adjusted to minimize Leela and SF evaluation difference)
 
-If this method were incorporated into main training, it would cleaner and closer to zero if Leela search were used rather than SF.
+If this method were incorporated into main training, it would cleaner and closer to zero if Leela search were used rather than SF. I think the effects would be very similar.
 ***
 
 Thanks to dkappe for suggestions and help.
