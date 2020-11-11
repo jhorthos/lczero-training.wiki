@@ -14,4 +14,4 @@ Because I have a large excess of under-utilized CPU, I am currently using SF12de
 def logistic(x, alpha):
 	return 2/(1+math.exp(-x/alpha))-1
 ```
-alpha was adjusted to minimize Leela and SF evaluations. 
+(alpha adjusted to minimize Leela and SF evaluation difference).
