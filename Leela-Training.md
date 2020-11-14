@@ -1,6 +1,6 @@
 # Network Links 
 ***
-See second entry below for **new Leela endgame networks (Lender)**. Now training in parallel 256x20b and 320x24b but early days. There is also an Lc0 build that can use two nets and switch at N pieces, thanks to Hans Ekbrand (PR1452).
+See second entry below for Leela endgame networks (Lender). Now training in parallel 256x20b and 320x24b but early days. There is also an Lc0 build that can use two nets and switch at N pieces, thanks to Hans Ekbrand (PR1452). Lender training slowed, working mostly on J94, which looks promising.
 ***
 **J94 384x30b:** value repair continuation of J92 with starting net J92-320.
 * [J94-40](https://storage.lczero.org/files/networks-contrib/J94-40)
@@ -11,10 +11,7 @@ Changed game increment/training window up to J92-105 (no effect on sampling rate
 Window size change didn't seem to work well, so I am now calling that a branch (at the risk of confusion - only J92B-205 = old J92-205 is affected). Restarted training after J92-190 with usual 4M window size, and posted after 20k steps (J92-210). Will continue as games come in.
 
 Standard matches shown below will be only once every 20k or 30k steps now. Gains are very slow at this point.  
-Starting with J92-260 the LR is dropped to 0.00015.  
   
-NOTE - STARTING WITH J92-340, training will include a small percentage of value repair games, which use SF12 (1M nodes) to identify poor positional J92 evaluations (no search). This is clearly non-zero, so if community sentiment is to continue zero-only nets in competition, J92-330 is effectively the last one from this series. **Decided to make the Value Repair a new training series J94 - coming soon.**
-
 * [J92-330](https://storage.lczero.org/files/networks-contrib/J92-330)  &nbsp;&nbsp; last zero-only net
 * [J92-320](https://storage.lczero.org/files/networks-contrib/J92-320) 
 * [J92-310](https://storage.lczero.org/files/networks-contrib/J92-310)   
