@@ -18,7 +18,7 @@ Because I have a large excess of under-utilized CPU, I am currently using SF12de
 def logistic(cp, alpha):
 	return 2/(1+math.exp(-cp/alpha))-1
 ```
-(alpha=170 currently, adjusted to minimize Leela and SF evaluation difference)
+(alpha=170 currently, adjusted to minimize Leela and SF evaluation difference after conversion)
 
 If this method were incorporated into main training, it would cleaner and closer to zero if Leela search were used rather than SF. I think the effects would be very similar.
 ***
