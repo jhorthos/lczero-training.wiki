@@ -8,6 +8,8 @@ Value repair self-play games are mixed with normal training games for network tr
 
 A trial run using a Lender net suggests that the method improves Elo.
 
+I finally figured out how to get policy information (in Python chess from 1-node tests), so this method could also be used for Policy Repair.
+
 ***
 Because I have a large excess of under-utilized CPU, I am currently using SF12dev for evaluation. The centipawn score is converted to a Q-like value using a logistic function with output in the range [-1.0, 1.0]. Positions where Leela no-search evaluation (Q) differs from the Q-like value by 0.5 or more are candidates for value repair training. Currently about 2-3% of positions meet these criteria.
 
