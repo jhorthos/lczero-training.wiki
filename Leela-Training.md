@@ -3,7 +3,8 @@
 See second entry below for Leela endgame networks (Lender). Now training in parallel 256x20b and 320x24b but early days. There is also an Lc0 build that can use two nets and switch at N pieces, thanks to Hans Ekbrand (PR1452). Lender training slowed, working mostly on J94, which looks promising.
 ***
 **J94 384x30b:** value repair continuation of J92 with starting net J92-320. Between 10 and 20% of training games are from value repair positions, with the remainder from ongoing T60 games. Current training is at same LR, window size, sampling rate and other settings as J92-320 was, with the only difference being substitution of value repair games for some fraction of the usual T60 training games. [Value Repair method](https://github.com/jhorthos/lczero-training/wiki/Value-Repair-method)  
-I will post every 20k training steps, about once every 2 or 3 days: 
+**J94 will be on pause for a week or so from 2020-11-19 as I investigate the best value repair strategy at a higher LR.**  
+* [J94-80](https://storage.lczero.org/files/networks-contrib/J94-80)
 * [J94-60](https://storage.lczero.org/files/networks-contrib/J94-60)  
 * [J94-40](https://storage.lczero.org/files/networks-contrib/J94-40)
 ***
