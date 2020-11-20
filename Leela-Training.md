@@ -5,7 +5,7 @@ See second entry below for Leela endgame networks (Lender). Now training in para
 After a delay due to new hardware and installation issues, a series of J95 test trains are now started with LR 4x higher than J94 so that trends are clearer. Based on those results, either J94 will be continued with best practice, or more likely a new J96 run will be started with an earlier parent net (leaving more T60 games available for extended training) and higher LR at first.
 ***
 **J94 384x30b:** value repair continuation of J92 with starting net J92-320. Between 10 and 20% of training games are from value repair positions, with the remainder from ongoing T60 games. Current training is at same LR, window size, sampling rate and other settings as J92-320 was, with the only difference being substitution of value repair games for some fraction of the usual T60 training games. [Value Repair method](https://github.com/jhorthos/lczero-training/wiki/Value-Repair-method)  
-**J94 will be on pause for a week or so from 2020-11-19 as I investigate the best value repair strategy at a higher LR.**  
+**J94 will be on pause for a week or so from 2020-11-19 as I investigate the best value repair strategy at a higher LR (see previous section).**  
 * [J94-80](https://storage.lczero.org/files/networks-contrib/J94-80)
 * [J94-60](https://storage.lczero.org/files/networks-contrib/J94-60)  
 * [J94-40](https://storage.lczero.org/files/networks-contrib/J94-40)
