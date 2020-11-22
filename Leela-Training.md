@@ -6,7 +6,8 @@ After a delay due to new hardware and installation issues, a series of J95 test 
 J95.1 has 20% value repair games, J95.2 will have 10% value repair games, J95.3 will have 5% value repair games  
 Each set is training for 20k steps on 2M total games (LR 0.0004), with the rest from recent T60 training.   
 Results so far from Tilps value head test:
-```# PLAYER    :  RATING  ERROR   POINTS  PLAYED   (%)     W     L     D  D(%)  CFS(%)
+```
+# PLAYER    :  RATING  ERROR   POINTS  PLAYED   (%)     W     L     D  D(%)  CFS(%)
 J95.1-10    :    27.0    4.6  10764.5   20000    54  9548  8019  2433    12     100
 J92-200     :     0.0   ----   9235.5   20000    46  8019  9548  2433    12     ---
 ```
