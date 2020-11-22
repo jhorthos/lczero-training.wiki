@@ -4,7 +4,7 @@ See entry below for Leela endgame networks (Lender). Now training in parallel 25
 ***
 After a delay due to new hardware and installation issues, a series of J95 test trains are now started with LR 4x higher than J94 so that trends are clearer. Based on those results, either J94 will be continued with best practice, or more likely a new J96 run will be started with an earlier parent net (leaving more T60 games available for extended training) and higher LR at first.  
 J95.1 has 20% value repair games, J95.2 will have 10% value repair games, J95.3 will have 5% value repair games  
-Each set is training for 20k steps on 2M total games, with the rest from recent T60 training.   
+Each set is training for 20k steps on 2M total games (LR 0.0004), with the rest from recent T60 training.   
 Results so far from Tilps value head test:
 ```# PLAYER    :  RATING  ERROR   POINTS  PLAYED   (%)     W     L     D  D(%)  CFS(%)
 J95.1-10    :    27.0    4.6  10764.5   20000    54  9548  8019  2433    12     100
