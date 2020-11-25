@@ -2,15 +2,10 @@
 ***
 See entry below for Leela endgame networks (Lender). Now training in parallel 256x20b and 320x24b but early days. There is also an Lc0 build that can use two nets and switch at N pieces, thanks to Hans Ekbrand (PR1452). Lender training slowed, working mostly on J94/J95 (value repair), which look promising.
 ***
-After a delay due to new hardware and installation issues, a series of J95 test trains are now started with LR 4x higher than J94 so that trends are clearer. Based on these results, either J94 will be continued with best practice, or more likely a new J96 run will be started with an earlier parent net (leaving more T60 games available for extended training) and higher LR at first.  
-J95.1 has 20% value repair games, J95.2 will have 10% value repair games, J95.3 will have 5% value repair games  
-Each set is training for 20k steps on 2M total games (LR 0.0004), with the rest from recent T60 training.   
-Results so far from Tilps value head test (-10 means 10k steps, J92-200 is the parent net for each):
-```
-# PLAYER    :  RATING  ERROR   POINTS  PLAYED   (%)     W     L     D  D(%)  CFS(%)
-J95.1-10    :    27.0    4.6  10764.5   20000    54  9548  8019  2433    12     100
-J92-200     :     0.0   ----   9235.5   20000    46  8019  9548  2433    12     ---
-```
+**J96 384x30b:** value repair continuation of J92 with starting net J92-200 and LR 0.0004. The higher LR and the earlier branch point from J92 will allow value repair games to contribute more effectively. Because of these changes, the J96 network Elo may take a while to reach the top Elo from J92. (J94 is terminated in favor of J96)
+
+***
+J95 (testing best proportion of value repair games) was umm... complex but suggests that 10 to 20% value repair games is best. 
 ***
 **J94 384x30b:** value repair continuation of J92 with starting net J92-320. Between 10 and 20% of training games are from value repair positions, with the remainder from ongoing T60 games. Current training is at same LR, window size, sampling rate and other settings as J92-320 was, with the only difference being substitution of value repair games for some fraction of the usual T60 training games. [Value Repair method](https://github.com/jhorthos/lczero-training/wiki/Value-Repair-method)  
 **J94 will be on pause for a week or so from 2020-11-19 as I investigate the best value repair strategy at a higher LR (see previous section).**  
