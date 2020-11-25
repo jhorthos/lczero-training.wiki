@@ -2,7 +2,7 @@
 ***
 See entry below for Leela endgame networks (Lender). Now training in parallel 256x20b and 320x24b but early days. There is also an Lc0 build that can use two nets and switch at N pieces, thanks to Hans Ekbrand (PR1452). Lender training slowed, working mostly on J94/J95 (value repair), which look promising.
 ***
-**J96 384x30b:** value repair continuation of J92 with starting net J92-200 and LR 0.0004. The higher LR and the earlier branch point from J92 will allow value repair games to contribute more effectively. Because of these changes, the J96 network Elo may take a while to reach the top Elo from J92. (J94 is terminated in favor of J96)
+**J96 384x30b:** value repair continuation of J92 with starting net J92-200 and LR 0.0004. Relative to J94, the higher LR and the earlier branch point from J92 will allow value repair games to contribute more effectively. Because of these changes, J96 Elo may take a while to excel. (J94 is terminated in favor of J96)
 
 ***
 J95 (testing best proportion of value repair games) was umm... complex but suggests that 10 to 20% value repair games is best. 
