@@ -5,7 +5,7 @@ See entry below for Leela endgame networks (Lender). Now training in parallel 25
 **J96 384x30b:** value repair continuation of J92 with starting net J92-200. The earlier branch point (J92-200) gives me plenty of T60 games to mix in. After additional testing, I elected to start with LR 0.0001 after all. I will try to post new nets about every 2 days, every 16k steps. (J94 is terminated in favor of J96)
 * [J96-28](https://storage.lczero.org/files/networks-contrib/J96-28)  
   
-Notes: J96.1-28 is for my book keeping - it is the same as the official release J96-28. J92-200 is the parent net for the J96 branch.  
+Notes: J96.1-28 (below) is for my book keeping - it is the same as the official release J96-28. J92-200 is the parent net for the J96 branch.  
 
 **value-head only matches:**
 ```   
