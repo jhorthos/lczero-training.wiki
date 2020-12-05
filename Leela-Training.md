@@ -3,6 +3,7 @@
 See entry below for Leela endgame networks (Lender). There is also an Lc0 build that can use two nets and switch at N pieces, thanks to Hans Ekbrand (PR1452). Lender training slowed, working mostly on J94/J95 (value repair), which look promising.
 ***
 **J96 384x30b:** value repair continuation of J92 with starting net J92-200. The earlier branch point (J92-200) gives me plenty of T60 games to mix in. After additional testing, I elected to start with LR 0.0001 after all. I will try to post new nets about every 2 days, every 16k steps. (J94 is terminated in favor of J96)   [Value Repair method](https://github.com/jhorthos/lczero-training/wiki/Value-Repair-method)  
+  
 An interesting apparent limit in value head gains was hit - see table below. Based on preliminary tests, I think this is because the ratio of T60 to value repair games should be higher (since each Value Repair game effectively contributes only 1 repair position, this is not so surprising). Testing further now, and seeing if I can generate the Value Repair positions faster, since that will be limiting.
 * [J96-44](https://storage.lczero.org/files/networks-contrib/J96-44)  
 * [J96-28](https://storage.lczero.org/files/networks-contrib/J96-28)  
