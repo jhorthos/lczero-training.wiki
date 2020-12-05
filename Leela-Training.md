@@ -2,17 +2,33 @@
 ***
 See entry below for Leela endgame networks (Lender). There is also an Lc0 build that can use two nets and switch at N pieces, thanks to Hans Ekbrand (PR1452). Lender training slowed, working mostly on J94/J95 (value repair), which look promising.
 ***
-**J96 384x30b:** value repair continuation of J92 with starting net J92-200. The earlier branch point (J92-200) gives me plenty of T60 games to mix in. After additional testing, I elected to start with LR 0.0001 after all. I will try to post new nets about every 2 days, every 16k steps. (J94 is terminated in favor of J96)   [Value Repair method](https://github.com/jhorthos/lczero-training/wiki/Value-Repair-method)
+**J96 384x30b:** value repair continuation of J92 with starting net J92-200. The earlier branch point (J92-200) gives me plenty of T60 games to mix in. After additional testing, I elected to start with LR 0.0001 after all. I will try to post new nets about every 2 days, every 16k steps. (J94 is terminated in favor of J96)   [Value Repair method](https://github.com/jhorthos/lczero-training/wiki/Value-Repair-method)  
+An interesting apparent limit in value head gains was hit - see table below. Based on preliminary tests, I think this is because the ratio of T60 to value repair games should be higher (since each Value Repair game effectively contributes only 1 repair position, this is not so surprising). Testing further now, and seeing if I can generate the Value Repair positions faster, since that will be limiting.
 * [J96-44](https://storage.lczero.org/files/networks-contrib/J96-44)  
 * [J96-28](https://storage.lczero.org/files/networks-contrib/J96-28)  
   
-Notes: J96.1-28 (below) is for my book keeping - it is the same as the official release J96-28. J92-200 is the parent net for the J96 branch.  
+Notes: J96.1 is for my book keeping - they are same as the official release J96 nets. J92-200 is the parent net for the J96 branch.  
 
 **value-head only matches:**
 ```   
-   # PLAYER           :  RATING  ERROR  POINTS  PLAYED   (%)     W     L     D  D(%)  CFS(%)
-   1 nets/J96.1-28    :    27.7    6.8  5393.5   10000    54  4778  3991  1231    12     100
-   2 nets/J92-200     :     0.0   ----  4606.5   10000    46  3991  4778  1231    12     ---
+   # PLAYER           :  RATING  ERROR   POINTS  PLAYED   (%)      W      L      D  D(%)  CFS(%)
+   1 nets/J96.1-16    :    33.6    6.8   5477.5   10000    55   4874   3919   1207    12      59
+   2 nets/J96.1-6     :    32.6    6.7   5462.5   10000    55   4865   3940   1195    12      51
+   3 nets/J96.1-36    :    32.5    6.6   5461.0   10000    55   4930   4008   1062    11      58
+   4 nets/J96.1-20    :    31.5    6.6   5448.0   10000    54   4847   3951   1202    12      72
+   5 nets/J96.1-52    :    28.7    6.7   5407.5   10000    54   4853   4038   1109    11      52
+   6 nets/J96.1-44    :    28.4    6.6   5403.5   10000    54   4861   4054   1085    11      56
+   7 nets/J96.1-28    :    27.7    6.4   5393.5   10000    54   4778   3991   1231    12      56
+   8 nets/J96.1-30    :    27.0    6.5   5383.5   10000    54   4822   4055   1123    11      56
+   9 nets/J96.1-12    :    26.3    6.6   5374.0   10000    54   4711   3963   1326    13      70
+  10 nets/J96.1-10    :    23.8    6.7   5339.0   10000    53   4703   4025   1272    13      59
+  11 nets/J96.1-11    :    22.7    6.8   5323.5   10000    53   4666   4019   1315    13      70
+  12 nets/J96.1-9     :    20.1    6.6   5285.5   10000    53   4668   4097   1235    12      53
+  13 nets/J96.1-2     :    19.8    6.5   5281.0   10000    53   4675   4113   1212    12      61
+  14 nets/J96.1-4     :    18.4    6.6   5262.5   10000    53   4606   4081   1313    13      54
+  15 nets/J96.1-1     :    18.0    7.0   5256.0   10000    53   4647   4135   1218    12      54
+  16 nets/J96.1-3     :    17.5    6.5   5249.0   10000    52   4648   4150   1202    12     100
+  17 nets/J92-200     :     0.0   ----  74192.5  160000    46  64539  76154  19307    12     ---
 ```
 
 **policy-head only matches:**
