@@ -2,6 +2,9 @@
 ***
 See entry below for Leela endgame networks (Lender). There is also an Lc0 build that can use two nets and switch at N pieces, thanks to Hans Ekbrand (PR1452). Lender training slowed, working mostly on J94/J95 (value repair), which look promising.
 ***
+**J104 128x10b:** value repair with starting net 703810.
+* [J104.1-30](https://storage.lczero.org/files/networks-contrib/J104.1-30)  
+***
 **J98 384x30b:** value repair continuation with starting net J92-320. Details to come.
 * [J98.1-16](https://storage.lczero.org/files/networks-contrib/J98.1-16)  
 * [J98.3-8](https://storage.lczero.org/files/networks-contrib/J98.3-8)  
