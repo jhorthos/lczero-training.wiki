@@ -1,6 +1,6 @@
 Tests run with Tilps multi-threaded policy head tester on a 12-ply book.
-Currently anchored with net 66700.
-
+Currently anchored with net 66700, sorted on network.
+```
 PLAYER  RATING  ERROR   PLAYED  W       L       D       D(%)    CFS(%)
 66975   -1.2    2.9     40000   12796   12933   14271   36      55
 66950   0.1     3.1     40000   12999   12983   14018   35      54
@@ -22,5 +22,5 @@ PLAYER  RATING  ERROR   PLAYED  W       L       D       D(%)    CFS(%)
 66550   -4.2    3.1     40000   12574   13055   14371   36      69
 66525   -5.3    3.0     40000   12620   13222   14158   35      100
 66500   -80.4   3.1     40000   8838    17838   13324   33      ---
-
+```
 
