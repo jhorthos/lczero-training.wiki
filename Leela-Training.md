@@ -2,6 +2,12 @@
 ***
 See entry below for Leela endgame networks (Lender). There is also an Lc0 build that can use two nets and switch at N pieces, thanks to Hans Ekbrand (PR1452). Lender training slowed, working mostly on J94/J95 (value repair), which look promising.
 ***
+**J94 384x30b:** value repair continuation of J92 with starting net J92-320. Between 10 and 20% of training games are from value repair positions, with the remainder from ongoing T60 games. Current training is at same LR, window size, sampling rate and other settings as J92-320 was, with the only difference being substitution of value repair games for some fraction of the usual T60 training games. [Value Repair method](https://github.com/jhorthos/lczero-training/wiki/Value-Repair-method)  
+**J94 will be on pause for a week or so from 2020-11-19 as I investigate the best value repair strategy at a higher LR (see previous section).**  
+* [J94-80](https://storage.lczero.org/files/networks-contrib/J94-80)
+* [J94-60](https://storage.lczero.org/files/networks-contrib/J94-60)  
+* [J94-40](https://storage.lczero.org/files/networks-contrib/J94-40)
+***
 **J104 128x10b:** value repair with starting net 703810. Parameters for collecting value repair games are now optimized and this run uses a 2:1 ratio of near-end T70 training games to games initiated from value repair positions. 
 * [J104.1-30](https://storage.lczero.org/files/networks-contrib/J104.1-30)  
 ***
@@ -47,12 +53,7 @@ Notes: J96.1 is for my book keeping - they are same as the official release J96 
 ```
 ***
 J95 (testing best proportion of value repair games) was umm... complex but suggests that 10 to 20% value repair games is best. 
-***
-**J94 384x30b:** value repair continuation of J92 with starting net J92-320. Between 10 and 20% of training games are from value repair positions, with the remainder from ongoing T60 games. Current training is at same LR, window size, sampling rate and other settings as J92-320 was, with the only difference being substitution of value repair games for some fraction of the usual T60 training games. [Value Repair method](https://github.com/jhorthos/lczero-training/wiki/Value-Repair-method)  
-**J94 will be on pause for a week or so from 2020-11-19 as I investigate the best value repair strategy at a higher LR (see previous section).**  
-* [J94-80](https://storage.lczero.org/files/networks-contrib/J94-80)
-* [J94-60](https://storage.lczero.org/files/networks-contrib/J94-60)  
-* [J94-40](https://storage.lczero.org/files/networks-contrib/J94-40)
+
 ***
 **J92 384x30b:** starting with net sv_384x30-t60-4300, training on T60 games from 2020-06-26 onward, at LR 0.0006 and 30k steps per 4 million game window. LR 0.0006 from start, changed to 0.0004 at step 85k. Q-ratio 0.0, has MLH head. 
 
