@@ -1,5 +1,6 @@
 Tests run with Tilps multi-threaded policy head tester on a 12-ply book.  
 Currently anchored with net 66700, sorted on network:
+Hmm, this is resorted by net number - the CFS refers to the next highest Elo net. Probably should remove.
 ```
 PLAYER  RATING  ERROR   PLAYED  W       L       D       D(%)    CFS(%)
 67025   0.8     3.1     40000   12944   12848   14208   36      63
