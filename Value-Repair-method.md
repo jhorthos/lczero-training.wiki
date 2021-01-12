@@ -16,7 +16,7 @@ def logistic(cp, alpha):
 ```
 (alpha=170 currently, adjusted to minimize Leela and SF evaluation difference after conversion)
 ***
-If this method were incorporated into main training, it would cleaner and closer to zero if Leela search were used rather than SF. I think the effects would be very similar. Efforts are underway to incorporate the method in future training runs by weighting training positions based on disagreement in evaluation before and after search for each move. 
+Efforts are underway to incorporate the method in future training runs by weighting training positions based on disagreement in evaluation before and after search for each move. 
 ***
 Graph of 1 million such positions, with a lowess regression line in blue:  
 ![Q graph](https://user-images.githubusercontent.com/44555796/98852241-3dcd3c00-240c-11eb-8a72-121f34842126.png)
