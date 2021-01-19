@@ -1,9 +1,12 @@
+All matches will go to 20k games, please don't over-interpret early results. 
+
+```
    # PLAYER                :  RATING  ERROR   POINTS  PLAYED   (%)     W     L      D  D(%)  CFS(%)
    1 lc0.net.67250         :     1.9    3.5   7906.0   15729    50  3022  2939   9768    62      85
    2 stockfish_20121821    :     0.0   ----  18292.5   36645    50  6867  6927  22851    62      59
    3 lc0.net.66850         :    -0.4    3.1   9990.0   20000    50  3743  3763  12494    62      54
    4 lc0.net.66950         :    -1.2   13.6    456.5     916    50   162   165    589    64     ---
-
+```
 
 
 ***
