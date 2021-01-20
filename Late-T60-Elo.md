@@ -2,11 +2,12 @@ lc0 1,500 nodes, SF12dev 600k nodes, full command below.
 All matches will go to 20k games, please don't over-interpret early results. 
 
 ```
-   # PLAYER                :  RATING  ERROR   POINTS  PLAYED   (%)     W     L      D  D(%)  CFS(%)
-   1 lc0.net.67250         :     1.9    3.5   7906.0   15729    50  3022  2939   9768    62      85
-   2 stockfish_20121821    :     0.0   ----  18292.5   36645    50  6867  6927  22851    62      59
-   3 lc0.net.66850         :    -0.4    3.1   9990.0   20000    50  3743  3763  12494    62      54
-   4 lc0.net.66950         :    -1.2   13.6    456.5     916    50   162   165    589    64     ---
+    # PLAYER                :  RATING  ERROR   POINTS  PLAYED   (%)      W      L      D  D(%)  CFS(%)
+   1 lc0.net.67250         :     2.1    3.0  10058.5   20000    50   3817   3700  12483    62      63
+   2 lc0.net.67225         :     1.0    5.6   2841.0    5666    50   1077   1061   3528    62      64
+   3 stockfish_20121821    :     0.0   ----  30131.0   60339    50  11284  11361  37694    62      59
+   4 lc0.net.66850         :    -0.4    3.0   9990.0   20000    50   3743   3763  12494    62      59
+   5 lc0.net.66950         :    -0.9    3.6   7318.5   14673    50   2724   2760   9189    63     ---
 ```
 
 
