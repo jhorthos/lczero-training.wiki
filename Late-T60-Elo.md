@@ -1,3 +1,4 @@
+lc0 1500 nodes, SF12dev 6000000 nodes, full command below.
 All matches will go to 20k games, please don't over-interpret early results. 
 
 ```
