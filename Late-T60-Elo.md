@@ -1,7 +1,7 @@
 lc0 1,500 nodes, SF12dev 600k nodes, full command below.   
 All matches will go to 20k games, please don't over-interpret early results. 
 
-Coming soon: 67325 and more from before temp increase
+Coming soon: 67325 and more from before temp increase and I guess I should throw in J94-100 :-)
 
 ```
    # PLAYER                :  RATING  ERROR   POINTS  PLAYED      W      L      D  D(%)
