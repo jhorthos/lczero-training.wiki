@@ -1,5 +1,5 @@
 Tests run with Tilps multi-threaded policy head tester on a 12-ply book.  
-Currently anchored with net 66700, sorted on network:  
+Currently anchored with net 66700, sorted on network, with J94-100 arbitrarily listed first:  
 [CFS is removed because this is sorted by net number]
 ```
 PLAYER  RATING  ERROR   PLAYED  W       L       D       D(%)
