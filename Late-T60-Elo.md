@@ -1,6 +1,6 @@
 lc0 1,500 nodes, SF12dev 600k nodes, full command below.   
 All matches will go to 20k games, please don't over-interpret early results. 
-
+Reduced to once every 50 nets because I had trouble keeping up.
 Now sorted on net number with SF arbitrarily put at the bottom where it belongs :-)
 ```
    # PLAYER                :  RATING  ERROR    POINTS  PLAYED      W      L       D  D(%)
